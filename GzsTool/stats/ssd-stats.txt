@@ -1,4 +1,2 @@
-Stats:
-unmatchedHashes    [ 6736/26579] - 25.34332%
-matchedHashes      [19843/26579] - 74.65668%
-collsionHashes     [    0/26579] - 0%
+unmatchedHashes    [ 6524/26579] - 24.54569%
+matchedHashes      [20055/26579] - 75.45431%
