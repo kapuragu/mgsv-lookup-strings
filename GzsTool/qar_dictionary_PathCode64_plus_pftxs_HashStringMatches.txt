@@ -55,6 +55,7 @@
 100f30812fb83 /Assets/tpp/environ/object/mother_base/machine/mtbs_mchn030/sourceimages/mtbs_mchn030_bsm
 100f6c89d16f /Assets/tpp/environ/object/middle_africa/drum/mafr_drum001/sourceimages/mafr_drum001_vrtn002_srm
 100f9d8d13d82 /Assets/ssd/environ/object/ssd_afgh/crystal/ssda_crys002/sourceimages/ssda_crys002_vg_bsm_alp
+100fc3259f405 /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_103
 100ff7ea18fdc /Assets/tpp/pack/mission2/animal/waterway_I/anml_waterway_I_10
 10100319c77a2 /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/140/mafr_slod0_140_122
 101043d438178 /Assets/tpp/ui/texture/Shop/ui_shop_c76
@@ -230,6 +231,7 @@
 1035015367363 /Assets/ssd/pack/location/afgh/pack_extraSmall/118/afgh_path_118_162
 10351fbabbec3 /Assets/tpp/pack/location/mtbs/pack_cp/mtbs_plnt2_cp00_off
 103525d6c3923 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/106/afgh_slod0_106_104
+10353b9c55feb /Assets/tpp/font/hangle
 103567df98c89 /Assets/tpp/weapon/bar/Pictures/ba07_main2_def_nrm
 1035bf40651a8 /Assets/tpp/common_source/environ/middle_africa/cm_mafr_wdbr002/sourceimages/cm_mafr_wdbr002_nrm
 10367048cf5f3 /Assets/ssd/pack/location/afgh/pack_extraSmall/116/afgh_path_116_149
@@ -619,6 +621,7 @@
 109aeb8d11304 /Assets/mgo/pack/location/mba2/pack_small/107/mba2_107_108
 109b153b5c38a /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_2_2_i
 109b1947611a6 /Assets/tpp/pack/fova/mecha/all/mfv_scol_c18
+109b2b3c2dd8b /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_108
 109b7d420d4b2 /Assets/tpp/pack/location/afgh/pack_small/150/afgh_150_112
 109c6bbbd6fee /Assets/ssd/pack/location/afgh/pack_small/122/afgh_122_150
 109cdab49a0f6 /Assets/tpp/environ/object/afghanistan/door/afgh_door009/sourceimages/afgh_door009_srm
@@ -639,6 +642,7 @@
 10a0f46918bf7 /Assets/tpp/chara/ptn/Pictures/ptn0_item0_def_dtm
 10a13a808d004 /Assets/ssd/pack/location/spfc/pack_extraSmall/138/spfc_path_138_145
 10a1e721418ff /Assets/tpp/environ/object/afghanistan/tire/afgh_tire004/sourceimages/afgh_tire004_srm
+10a29dad4bf4f /Assets/tpp/font/chinese
 10a2a1854a8d5 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_14_h_alp
 10a2a91802ec9 /Assets/tpp/pack/location/afgh/pack_small/115/afgh_115_160
 10a4f3d24d8e9 /Assets/tpp/chara/avm/Pictures/hair/avm_hair0_c0_br0_bsm_alp
@@ -663,6 +667,7 @@
 10a77ee339f8b /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_ba_srm
 10a79e3adbf17 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/150/afgh_slod0_150_140
 10a7fdfd4d320 /Assets/tpp/weapon/snr/Pictures/sr06_scop0_def_nrm
+10a810b73953e /Assets/mgo/environ/object/mgo_mafr/tank/mgom_tank001/sourceimages/mgom_tank001_bsm_alp
 10a85a3c20aa3 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_fndt002/sourceimages/cm_mtbs_fndt002_pt_c05_bsm
 10a85fd5a20e8 /Assets/tpp/pack/collectible/chimera/receiver/ms00_main0_def_v00
 10a86d5c3b865 /Assets/tpp/ui/texture/EquipIcon/wp_icon_prt_main_alp
@@ -686,10 +691,12 @@
 10ac944804483 /Assets/tpp/common_source/environ/cyprus/cm_cypr_wall006/sourceimages/cm_cypr_wall006_srm
 10ace91bce09b /Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_config1
 10ad24f76ff37 /Assets/tpp/environ/object/mother_base/bridge/mtbs_brdg001/sourceimages/mtbs_brdg001_bb_c13_bsm
+10ad4d9c32267 /Assets/mgo/common_source/cubemap/environ/mgo_cuba/cm_mgoc_exdy001_cbm/souceimages/cm_mgoc_exdy001_cbm
 10ad4dc813e65 /Assets/tpp/common_source/environ/middle_africa/cm_mafr_flst001/sourceimages/cm_mafr_flst001_srm
 10ad588725dbc /Assets/tpp/environ/object/guantanamo/stone/gntn_ston001/sourceimages/gntn_ston001_vrtn002_bsm
 10adfac8ce757 /Assets/tpp/environ/object/cyprus/toilet/cypr_tlet001/sourceimages/cypr_tlet001_mb_bsm
 10ae5a4861e09 /Assets/tpp/environ/object/middle_africa/rock/mafr_rock003/sourceimages/mafr_rock003_r1_ly_bsm
+10b09addecfc5 /Assets/mgo/pack/location/afda/pack_small/108/afda_108_101
 10b133738e256 /Assets/tpp/environ/object/middle_africa/tree/mafr_tree005/sourceimages/mafr_tree005_bsm
 10b15d569ffce /Assets/tpp/pack/mission2/quest/afgh/fort/fort_q60013
 10b1cc70d0c19 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_7026_l_alp
@@ -1153,6 +1160,7 @@
 112663b43a31b /Assets/mgo/pack/player/fova/hat_m17
 1126dfac9ee32 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_7056_l_alp
 112703e27ec76 /Assets/tpp/pack/fova/chara/dlg/dlg0_plym0_v04
+11271aeda322f /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_107
 112724d00a851 /Assets/tpp/environ/object/cyprus/bridge/cypr_brdg001/sourceimages/cypr_brdg001_db_bsm_alp
 11282904cd47 /Assets/tpp/pack/location/afgh/pack_small/103/afgh_103_138
 1128dca118c55 /Assets/tpp/pack/location/mafr/pack_small/136/mafr_136_124
@@ -1469,6 +1477,7 @@
 11721d451405f /Assets/ssd/pack/location/afgh/pack_extraSmall/151/afgh_path_151_161
 11721ef8d3346 /Assets/tpp/ui/Subtitles/subp/EngVoice/KorText/s10052
 1172aa3647ddd /Assets/tpp/weapon/sup/Pictures/su09_main0_def_c00_bsm
+1172f0939b082 /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_107
 117324d94c239 /Assets/tpp/pack/location/afgh/pack_extraSmall/150/afgh_path_150_117
 117327fbdf0af /Assets/tpp/environ/object/afghanistan/tank/afgh_tank003/sourceimages/afgh_tank003_lbm
 1173b532d0be2 /Assets/ssd/chara/boy/Pictures/boy0_item1_def_bsm
@@ -1641,6 +1650,7 @@
 119d6dedd9322 /Assets/mgo/chara/rec_suit/Pictures/res1_main0_def_f_c00_bsm
 119d827785588 /Assets/sh/environ/object/shsb/can/shsb_cann001/sourceimages/cm_flat_nrm
 119e07e8c93fa /Assets/tpp/pack/location/mafr/pack_small/111/mafr_111_155
+119e0a7a34d50 /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_108
 119e517a5fe80 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_ctwk001/sourceimages/cm_gntn_ctwk001_fd_srm
 119e629a90cd3 /Assets/tpp/environ/object/middle_africa/med_equip/mafr_mdeq002/sourceimages/mafr_mdeq002_nrm
 119e81caa006a /Assets/tpp/environ/object/middle_africa/house/mafr_hous024/sourceimages/mafr_hous024_wb_bsm
@@ -1852,6 +1862,7 @@
 11da0737df0bf /Assets/tpp/environ/object/guantanamo/light/gntn_lght006/sourceimages/gntn_lght006_bsm
 11da8b5fd14b1 /Assets/tpp/mecha/bik/Pictures/bik0_ligt1_def_nrm
 11daa24fe95a7 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_gate002/sourceimages/cm_mtbs_gate002_vb_bsm
+11dae2b702811 /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_102
 11db0a19afe84 /Assets/tpp/chara/dlf/Pictures/ins1_main1_def_c00_bsm
 11db416c9442a /Assets/tpp/environ/object/mother_base/compressor_unit/mtbs_cmun001/sourceimages/mtbs_cmun001_v1_srm
 11db503cb70eb /Assets/tpp/environ/object/cyprus/building/cypr_buld001/sourceimages/cypr_buld001_do_srm
@@ -2693,6 +2704,7 @@
 12b8687b85794 /Assets/ssd/level_asset/defense_game/pfCamp/c24623_wave_01
 12b8ca3fabed5 /Assets/tpp/pack/location/afgh/pack_small/125/afgh_125_124
 12b91e59854ba /Assets/ssd/chara/body/Pictures/bdm8_main0_def_dtm
+12b9277fe262c /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_108
 12b929ef26500 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall021/sourceimages/cm_mtbs_wall021_vc_c08_bsm
 12b93a7f8634c /Assets/tpp/environ/superlow/mtbs/unique/uq0020/sourceimages/spl_mtbs_uq0020_hl_c08_bsm
 12b94d1b251cc /Assets/tpp/ui/texture/StaffImage/ui_face_215_2
@@ -3437,6 +3449,7 @@
 137427e757183 /Assets/mgo/pack/location/afc0/afc0
 137462259c8c5 /Assets/tpp/ui/texture/StaffImage/ui_face_146_1
 1374b4b650882 /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/150/mafr_slod0_150_128
+1374dae862a3e /Assets/mgo/pack/location/afda/pack_small/108/afda_108_105
 137529825daa2 /Assets/ssd/pack/location/afgh/pack_extraSmall/128/afgh_path_128_129
 13757e627f4e8 /Assets/tpp/environ/object/afghanistan/stone/afgh_ston002/sourceimages/afgh_ston002_c1_srm
 1375bf8760e6f /Assets/tpp/environ/object/afghanistan/cliff/afgh_clff042/sourceimages/afgh_clff042_cr_bsm_alp
@@ -3632,6 +3645,7 @@
 139e0106522a3 /Assets/tpp/pack/location/afgh/pack_extraSmall/117/afgh_path_117_125
 139e7606e2763 /Assets/tpp/environ/object/mother_base/manhole/mtbs_mnhl001/sourceimages/mtbs_mnhl001_bsm
 139ed95675e36 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_sign001/sourceimages/cm_afgh_sign001_bsm_alp
+139f841118661 /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_101
 139f881eea9c1 /Assets/tpp/ui/texture/StaffImage/ui_face_026_0
 139f9415445f6 /Assets/ssd/pack/mission/quest/mafr/lab/lab_q54100
 139fed4c00f22 /Assets/tpp/ui/texture/EquipIcon/npc/ui_wp_west_thg_020_alp
@@ -3669,6 +3683,7 @@
 13a7e6ddb74dc /Assets/tpp/pack/mission2/story/s10054/s10054_area
 13a81bf45c816 /Assets/tpp/chara/dds/Pictures/dds3_main0_dmg_c01_bsm
 13a8a1e6d5b4 /Assets/mgo/ui/texture/medal/ui_medal_11110_b_alp
+13a8b93794bef /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_103
 13a905f8c692 /Assets/tpp/environ/object/guantanamo/gate/gntn_gate003/sourceimages/gntn_gate003_hnm
 13a9315badfd7 /Assets/ssd/chara/npc/Pictures/npc4_clth0_def_nrm
 13a9af1e4196d /Assets/tpp/sound/asset/vox_ene_common
@@ -3701,6 +3716,7 @@
 13b11e12dd9a3 /Assets/tpp/environ/object/afghanistan/puddle/afgh_pddl001/sourceimages/afgh_pddl001_wt_bsm
 13b15e3d4f480 /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/156/afgh_slod1_156_100
 13b1616732e3b /Assets/tpp/mecha/mgm/Pictures/mgm1_head2_def_lbm
+13b1951c70b54 /Assets/tpp/ui/texture/Chapter/terop_chapter_3_cht_alp_nmp
 13b196dd3d674 /Assets/tpp/weapon/asw/Pictures/sm02_optn1_aw1_srm
 13b1a745ceece /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_32_l_alp
 13b235dcc288e /Assets/tpp/chara/cps/Pictures/cps1_main0_def_bsm
@@ -3748,6 +3764,7 @@
 13bd6ab0374b8 /Assets/mgo/script/tpplib/TppClock
 13bd6b5562bc1 /Assets/tpp/pack/player/avatar/deform/pldfrm_avf0_type0_v00
 13bde4ad85742 /Assets/ssd/pack/location/afgh/pack_extraSmall/143/afgh_path_143_151
+13bdf0eb64c0a /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_108
 13bdfc339e545 /Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_mg03_00_10_alp
 13be05ae270c /Assets/mgo/pack/location/mba1/pack_small/106/mba1_106_102
 13be5673f2824 /Assets/ssd/pack/location/afgh/pack_extraSmall/152/afgh_path_152_147
@@ -4032,6 +4049,7 @@
 13fcf018346a4 /Assets/tpp/environ/object/middle_africa/wood_box/mafr_wdbx001/sourceimages/mafr_wdbx001_vrtn002_nrm
 13fcf1fd8ca /Assets/tpp/weapon/asw/Pictures/ar01_main1_aw0_c00_bsm
 13fd12d8c9c85 /Assets/ssd/pack/location/afgh/pack_extraSmall/146/afgh_path_146_149
+13fd7e6541238 /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_104
 13fe42153b5c6 /Assets/tpp/ui/texture/StaffImage/ui_face_222_0
 13fe4b1eb9961 /Assets/ssd/pack/location/afgh/pack_small/119/afgh_119_138
 13fe86d8ff389 /Assets/tpp/pack/fova/chara/hrs/hrs0_v03_m02_c02
@@ -4495,6 +4513,7 @@
 14705cae80980 /Assets/ssd/pack/location/mafr/pack_small/154/mafr_154_121
 14707d45110c4 /Assets/tpp/weapon/smg/Pictures/sm02_main0_def_mtm
 1470d58b1fcbd /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/112/afgh_slod1_112_116
+14711d2e9f595 /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_106
 147124419db82 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_4_3_i
 14713e3af8d52 /Assets/tpp/pack/location/afgh/pack_small/114/afgh_114_144
 14718550922fc /Assets/tpp/common_source/environ/mother_base/cm_mtbs_ctwk004/sourceimages/cm_mtbs_ctwk004_c08_bsm
@@ -4605,6 +4624,7 @@
 148f29d64cfde /Assets/tpp/script/lib/TppInterrogation
 148fa7feeb2b0 /Assets/mgo/pack/location/afda/pack_dynamic/teamsneak/dynamic_teamsneak_afda_discA_2
 148fc7c29f13c /Assets/mgo/ui/ModelAsset/idroid/Pictures/id_MM_UniIcon
+1490cdead34a /Assets/tpp/pack/ui/lang/lang_default_data_kor
 14918549a9ac6 /Assets/tpp/pack/location/mafr/pack_small/116/mafr_116_159
 1491a1f42bfb3 /Assets/ssd/pack/location/afgh/pack_small/119/afgh_119_142
 149216d3a1336 /Assets/tpp/environ/object/afghanistan/heliport/afgh_hlpr001/sourceimages/afgh_hlpr001_sf_bsm
@@ -4641,6 +4661,7 @@
 1498d0c085635 /Assets/tpp/effect/vfx_pic/water/fx_wtrrip03_ks_alp_clp
 1498e88bdd1d /Assets/tpp/ui/texture/map/map_afgh/photo_divide/afgh_pht_dv_05_08_clp_alp
 1498eea77c2b8 /Assets/tpp/environ/object/cyprus/stairs/cypr_star001/sourceimages/cypr_star001_aa_srm
+14997f9f51f35 /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_102
 1499cfea33cc1 /Assets/ssd/pack/player/fova/arm/arm2_main0_v00
 149a7712bc9a7 /Assets/ssd/pack/environ/stagelow/afgh/small_lod0/122/afgh_slod0_122_152
 149a875be7be0 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_1_1_i
@@ -4674,6 +4695,7 @@
 149f7c497a8a8 /Assets/mgo/ui/texture/EquipIcon/color/com_c02
 14a0389780045 /Assets/tpp/environ/object/cyprus/window/cypr_wndw004/sourceimages/cypr_wndw004_fr_bsm_alp
 14a06260fe3fa /Assets/tpp/chara/wmu/Pictures/wmu1_mscl_def_srm
+14a0703e698f0 /Assets/mgo/pack/location/afda/pack_small/101/afda_101_106
 14a0aa8936b11 /Assets/tpp/chara/avm/Pictures/berd/avm_berd0_d2_srm
 14a0e4ee24cef /Assets/tpp/chara/sna/Pictures/sna3_main0_leg_dtm
 14a0f73e02d4c /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/160/afgh_slod0_160_100
@@ -5331,6 +5353,7 @@
 1547df5517e26 /Assets/tpp/chara/cdt/Pictures/cdt0_main0_def_nrm
 1547e973ca562 /Assets/tpp/pack/player/motion/equip/receiver/pl_rcvr_sm00
 15483e0b25fe8 /Assets/tpp/pack/fova/chara/dds/dds6_main0_v00
+15487466be8bf /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_107
 154880c3b7a9f /Assets/tpp/environ/object/mother_base/building/mtbs_buld014/sourceimages/mtbs_buld014_c16_bsm
 154884ce5acdf /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_5_2_m
 15490695736a2 /Assets/tpp/weapon/mzl/Pictures/mz00_main0_def_c00_bsm
@@ -5607,6 +5630,8 @@
 158ea022d0fcf /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/108/afgh_slod0_108_140
 158edad851ce6 /Assets/tpp/environ/object/cyprus/door/cypr_door002/sourceimages/cypr_door002_nrm
 158ee9a43f817 /Assets/tpp/item/psi/Pictures/psi0_fire0_def_bsm_alp_nomip
+158eeae54890a /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_108
+158f2245c0fcf /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_107
 158f246f94b3f /Assets/tpp/weapon/asw/Pictures/sm01_optn0_aw0_c00_bsm
 158f7aefae74a /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/158/afgh_slod0_158_158
 158f9741d1e40 /Assets/ssd/pack/location/mafr/pack_small/143/mafr_143_115
@@ -6078,6 +6103,7 @@
 160331728c824 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_8001_h_alp
 16035442d6a9 /Assets/mgo/ui/texture/EquipIcon/color/tes_c05
 160389609fca2 /Assets/tpp/environ/object/middle_africa/tree/mafr_tree025/sourceimages/mafr_tree025_bsm
+1604049f255fa /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_106
 1604251d99ca5 /Assets/tpp/environ/object/middle_africa/steel_frame/mafr_stfr001/sourceimages/mafr_stfr001_gr_srm
 16042e95676b8 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins001/sourceimages/afgh_rins001_11_bsm_alp
 16043d7d722d2 /Assets/tpp/pack/location/mafr/pack_small/162/mafr_162_111
@@ -6261,6 +6287,7 @@
 16284500cf3a0 /Assets/ssd/pack/location/afgh/pack_extraSmall/125/afgh_path_125_144
 16286790133bb /Assets/mgo/ui/texture/Avatar_mgo/base/ui_avatar_f_preset_base_3
 162875ba4146b /Assets/tpp/weapon/grl/Pictures/gl04_main0_def_srm
+16288ad7d9cb5 /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_104
 1628b32e06e6c /Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_sr02_00_20_alp
 162965d49844f /Assets/mgo/pack/player/fova/reh_c11
 1629717bf4f38 /Assets/ssd/chara/mbs/Pictures/mbs1_hair0_def_trm
@@ -6295,6 +6322,7 @@
 16301ef9eade9 /Assets/mgo/environ/object/mgo_rule/container/mgor_cntn003/sourceimages/mgor_cntn003_br_nrm
 16304eeaeba8f /Assets/tpp/environ/object/afghanistan/clod/afgh_clod007/sourceimages/afgh_clod007_srm
 16308a25d6996 /Assets/tpp/chara/sna/Pictures/sna_bdn0_def_srm
+1630949bb076c /Assets/mgo/environ/object/mgo_mafr/tower/mgom_twer001/sourceimages/mgom_twer001_lbm
 16309c8e93934 /Assets/sh/effect/vfx_pic/view/fx_viweye06_ks_clp
 1630b6e2c2339 /Assets/tpp/common_source/fmtr/terrain_decal/middle_africa/cm_mafr_td_road007/sourceimages/cm_mafr_td_road007_srm
 1630dfe795b6f /Assets/tpp/ui/ModelAsset/mb_cassette/Pictures/mb_cct_bg_roll_1
@@ -6380,6 +6408,7 @@
 1644c878db34e /Assets/ssd/pack/location/spfc/pack_small/129/spfc_129_134
 16451b13fa356 /Assets/tpp/sound/external/tape/tp_c_00000_17
 164542320047e /Assets/tpp/pack/ui/subtitles/EngVoice/EngText/s10200_subtitles
+16458c05bcfc0 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_104
 1645e8b65d081 /Assets/tpp/pack/location/afgh/pack_large/afgh_remnants
 16462c74efb8b /Assets/ssd/pack/location/afgh/pack_extraSmall/125/afgh_path_125_159
 1646cec4a411c /Assets/tpp/chara/ddg/Pictures/ddg0_body0_def_c02_bsm
@@ -6525,6 +6554,7 @@
 166988e80ece9 /Assets/tpp/pack/environ/stagelow/mafr/small_lod1/108/mafr_slod1_108_160
 16698bf5ae562 /Assets/tpp/environ/object/guantanamo/switch/gntn_swtc001/sourceimages/gntn_swtc001_nrm
 1669b49811f59 /Assets/tpp/weapon/snr/Pictures/sr06_main0_def_c00_bsm
+1669bf6e352f2 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_105
 1669c1e9df838 /Assets/tpp/pack/mission2/quest/mtbs/Common/quest_q101220
 1669e3ed46964 /Assets/tpp/pack/location/afgh/pack_small/131/afgh_131_159
 166a7ad25091c /Assets/tpp/environ/superlow/mtbs/unique/uq0000/sourceimages/spl_mtbs_uq0000_fl_c04_bsm
@@ -6563,6 +6593,7 @@
 16725c7c81c64 /Assets/ssd/pack/location/afgh/pack_small/120/afgh_120_137
 16728f2408c3a /Assets/mgo/pack/location/mba0/pack_dynamic/teamsneak/dynamic_teamsneak_mba0_discA_1
 1672b5ef6d562 /Assets/tpp/pack/location/mafr/pack_small/108/mafr_108_112
+1673075f00a02 /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_103
 167323aa3fc37 /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_w1_srm
 1673bc7902c8c /Assets/ssd/pack/location/afgh/pack_extraSmall/116/afgh_path_116_162
 1673ed28be9ac /Assets/tpp/environ/object/afghanistan/wall/afgh_wall005/sourceimages/afgh_wall005_nrm
@@ -7122,6 +7153,7 @@
 16fddec7faf6a /Assets/tpp/environ/superlow/mtbs/common/fndt_plnt_uc/sourceimages/spl_mtbs_fndt_uc_c16_bsm
 16fdf4f8f5b55 /Assets/tpp/weapon/mis/Pictures/ms02_main0_def_c00_bsm
 16fe05ba05949 /Assets/tpp/pack/location/mtbs/pack_area/mtbs_area_ly032_cl04
+16fe32d49f846 /Assets/mgo/pack/location/afda/pack_small/102/afda_102_103
 16fe491d21da1 /Assets/tpp/pack/location/mafr/pack_small/161/mafr_161_150
 16ff03d7805a6 /Assets/tpp/pack/collectible/fova/underBarrel/gl04_main2_def_clv
 16ff3679707a4 /Assets/ssd/pack/location/afgh/pack_extraSmall/132/afgh_path_132_160
@@ -7234,6 +7266,7 @@
 172080d49514e /Assets/tpp/environ/object/middle_africa/room/mafr_room001/sourceimages/mafr_room001_pv_srm
 1720ae405eb1e /Assets/tpp/environ/object/afghanistan/ammobox/afgh_ambx001/sourceimages/afgh_ambx001_bx_bsm
 1720cc237125b /Assets/tpp/pack/location/afgh/pack_small/136/afgh_136_110
+1720d6f2280dd /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_105
 1720ef6dd07c7 /Assets/tpp/environ/object/afghanistan/shutter/afgh_shtt001/sourceimages/afgh_shtt001_rb_bsm
 1720f3051ca9f /Assets/tpp/ui/texture/Resource/animal/image/ui_anml_2200
 1721375dbca3e /Assets/ssd/pack/player/fova/hats/hat32_main0_v00
@@ -7456,6 +7489,7 @@
 17581e4d87085 /Assets/tpp/pack/location/afgh/pack_small/159/afgh_159_122
 175886dcbe884 /Assets/tpp/weapon/asw/Pictures/sr02_main2_aw0_srm
 1759295e2feef /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/100/afgh_slod0_100_122
+175958451e2ca /Assets/mgo/pack/location/afda/pack_small/108/afda_108_107
 1759e4a26d75 /Assets/sh/environ/object/shsb/bridge/shsb_brdg001/sourceimages/cm_afgh_cncr001_srm
 175a5ac6155a9 /Assets/tpp/environ/object/afghanistan/bench/afgh_bnch001/sourceimages/afgh_bnch001_nrm
 175aa6265e13b /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/124/mafr_slod0_124_138
@@ -7762,6 +7796,7 @@
 17a1d99819402 /Assets/tpp/chara/chd/Pictures/chd1_main0_def_lbm
 17a1e181cf2ba /Assets/tpp/pack/location/mtbs/pack_layout/mtbs_color08
 17a1f9c9544b4 /Assets/ssd/pack/location/afgh/pack_extraSmall/136/afgh_path_136_162
+17a2132187ca0 /Assets/mgo/environ/object/mgo_gntn/toilet/mgog_tlet001/sourceimages/mgog_tlet001_nw_sbm
 17a274eb6b218 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall056/sourceimages/cm_afgh_wall056_srm
 17a29b5d83c22 /Assets/sh/environ/object/shsb/bath/shsb_bath001/sourceimages/shsb_bath001_ce01_bsm
 17a2aceabf915 /Assets/ssd/pack/location/afgh/pack_extraSmall/148/afgh_path_148_140
@@ -7772,6 +7807,7 @@
 17a402004895d /Assets/tpp/pack/environ/stagelow/mafr/small_lod1/156/mafr_slod1_156_120
 17a4741825739 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_chin001/sourceimages/cm_gntn_chin001_yl_srm
 17a4f411b372a /Assets/tpp/pack/location/mafr/pack_small/160/mafr_160_136
+17a4fba02c87b /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_101
 17a5285fb2ebd /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_56_l_alp
 17a588d0b6bf /Assets/mgo/ui/texture/icons/ui_None2_alp
 17a60cc4543a4 /Assets/ssd/pack/player/fova/body/bdm4_main2_v00
@@ -7897,6 +7933,7 @@
 17c47f0b6c70c /Assets/tpp/common_source/ui/common_texture/cm_ui_mark_checkbox
 17c4fab5d9ee5 /Assets/tpp/environ/object/guantanamo/alarm_lamp/gntn_allm002/sourceimages/gntn_allm002_m3_bsm
 17c598c990d95 /Assets/tpp/item/zip/Pictures/zip0_main0_def_mtm
+17c5c63bfaee7 /Assets/tpp/pack/ui/lang/lang_tpp_fob_kor
 17c5dd662ec3c /Assets/tpp/mecha/mgm/Pictures/mgm0_sids0_def_srm
 17c6193f4a0ce /Assets/mgo/chara/avm/Pictures/face/avf0_type0_v03_c00_bsm
 17c6583bdf3c9 /Assets/tpp/environ/object/middle_africa/chimney/mafr_chmn001/sourceimages/mafr_chmn001_st_bsm
@@ -7945,6 +7982,7 @@
 17d358b6b5bb9 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall021/sourceimages/cm_mtbs_wall021_vd_c16_bsm
 17d3cb2090208 /Assets/tpp/environ/object/mother_base/building/mtbs_buld014/sourceimages/mtbs_buld014_c15_bsm
 17d3d63d8b24c /Assets/ssd/mecha/whm/Pictures/whm0_eneg0_def_srm
+17d3ef988aed /Assets/mgo/pack/location/cuba/pack_dynamic/freeplay/dynamic_fp_cuba
 17d42bd1ea59b /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/134/afgh_slod0_134_162
 17d4af5b6277e /Assets/mgo/chara/avm/Pictures/hair/avf_hair0_d0_rd0_bsm_alp
 17d4e4aaa4da2 /Assets/tpp/chara/dlc/Pictures/dlc0_body0_def_lbm
@@ -7954,6 +7992,7 @@
 17d54ddcc1e8f /Assets/tpp/common_source/environ/mother_base/cm_mtbs_sttw001/sourceimages/cm_mtbs_sttw001_hnm
 17d59d1d6e6c5 /Assets/mgo/pack/location/afc0/pack_small/103/afc0_103_105
 17d63efac0d74 /Assets/ssd/pack/location/mafr/pack_extraSmall/149/mafr_path_149_129
+17d650662894e /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_107
 17d6d8c8ed7b2 /Assets/tpp/pack/location/afgh/pack_small/148/afgh_148_140
 17d712daa1453 /Assets/ssd/pack/mission/quest/afgh/village/village_q11210
 17d7589e9f592 /Assets/mgo/pack/location/mba0/pack_small/101/mba0_101_105
@@ -8539,6 +8578,7 @@
 1865724dbf72d /Assets/tpp/common_source/environ/mother_base/cm_mtbs_hndr004/sourceimages/cm_mtbs_hndr004_bsm
 18657251b81c8 /Assets/tpp/weapon/bar/Pictures/ba00_main5_def_c00_bsm
 1865c0d02acc3 /Assets/ssd/pack/location/mafr/pack_small/148/mafr_148_128
+1865d0a91f2a3 /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_105
 1865d5d3008cb /Assets/tpp/chara/dds/Pictures/dds4_main0_def_c01_bsm
 1865f59b140b /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/132/mafr_slod0_132_140
 186613fd8d664 /Assets/tpp/pack/player/fova/plfova_sna8_main0_c50
@@ -9199,6 +9239,7 @@
 19016eb3f6316 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_clff005/sourceimages/cm_afgh_clff005_nc_nrm
 190183e66d0f2 /Assets/mgo/pack/location/mba2/pack_small/106/mba2_106_107
 1901f80d176b6 /Assets/ssd/pack/location/mafr/pack_small/127/mafr_127_128
+19021a200b6c1 /Assets/tpp/font/font_def_hgl
 1902708442bb5 /Assets/tpp/pack/location/afgh/pack_small/155/afgh_155_105
 1903256fd5789 /Assets/tpp/pack/collectible/chimera/sight/st14_main0_def_v00
 1903c5077bad5 /Assets/tpp/pack/collectible/chimera/magazine/hg10_ammo1_def
@@ -9336,6 +9377,7 @@
 1924fe093ee90 /Assets/tpp/environ/object/cyprus/fence/cypr_fenc001/sourceimages/cypr_fenc001_wd_nrm
 1925208648360 /Assets/ssd/item/tbx/Pictures/tbx0_main1_def_srm
 19255bd4488ec /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/144/mafr_slod0_144_110
+1925c8313a08e /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_102
 1925cf81a2243 /Assets/mgo/pack/location/cuba/pack_small/108/cuba_108_105
 1925e9ca4f709 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/134/afgh_slod0_134_102
 19263f9637910 /Assets/tpp/common_source/environ/middle_africa/cm_mafr_shtt001/sourceimages/cm_mafr_shtt001_srm
@@ -9385,6 +9427,7 @@
 192f4d2fcce5a /Assets/tpp/environ/object/mother_base/crane/mtbs_cran001/sourceimages/mtbs_cran001_va_c01_bsm
 192ff72541482 /Assets/tpp/pack/collectible/chimera/muzzle/mz31_main0_def_v00
 19301119f3a8d /Assets/tpp/pack/fova/chara/wss/wss0_main0_v00
+1931044b1e475 /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_102
 193115d95d83e /Assets/tpp/pack/location/afgh/pack_extraSmall/152/afgh_path_152_128
 1931292b175a8 /Assets/tpp/environ/object/afghanistan/grass/afgh_grss024/sourceimages/afgh_grss024_v2_bsm_alp
 193148dec8edb /Assets/mgo/pack/player/fova/com_m014
@@ -9716,6 +9759,8 @@
 19845642276c2 /Assets/ssd/pack/location/afgh/pack_small/147/afgh_147_134
 1984c99b2cf30 /Assets/tpp/pack/location/afgh/pack_small/114/afgh_114_109
 19851986b47e5 /Assets/tpp/chara/avm/Pictures/berd/avm_berd1_e0_rd0_bsm_alp
+19852a0297729 /Assets/mgo/pack/location/afda/pack_small/101/afda_101_103
+19858dbc5204d /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_101
 1985d40f9081d /Assets/tpp/chara/kaz/Pictures/kaz0_body2_def_bsm
 1986952c714b1 /Assets/tpp/pack/collectible/fova/stock/sk00_main2_def_clv
 1986eb5ffb7b5 /Assets/ssd/pack/location/afgh/pack_small/144/afgh_144_159
@@ -10273,6 +10318,7 @@
 1a0d5615a1d60 /Assets/ssd/pack/location/afgh/pack_extraSmall/135/afgh_path_135_152
 1a0d630170c86 /Assets/tpp/environ/object/mother_base/tent/mtbs_tent001/sourceimages/mtbs_tent001_cl_srm
 1a0d6aaa7c569 /Assets/tpp/pack/location/mafr/pack_small/133/mafr_133_124
+1a0db26256195 /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_103
 1a0ded02e2c92 /Assets/mgo/chara/glasses/Pictures/gls4_main0_def_srm
 1a0e4ceb9b0a /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_4_4_q
 1a0e8506f7cc0 /Assets/tpp/ui/texture/Photo/tpp/demo/mission_demo_s10115_04
@@ -10528,6 +10574,7 @@
 1a4ad497de8b8 /Assets/tpp/sound/external/tape/tp_m_10160_07
 1a4b0ba371667 /Assets/tpp/pack/collectible/fova/stock/sm00_stck0_def_cam
 1a4bc8765e9b5 /Assets/ssd/pack/location/mafr/pack_small/153/mafr_153_118
+1a4bc9e056a65 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_103
 1a4be0bf1ef5f /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/158/afgh_slod0_158_130
 1a4bf86fb7f6d /Assets/tpp/environ/object/afghanistan/pipe/afgh_pipe006/sourceimages/afgh_pipe006_v1_srm
 1a4c273deffac /Assets/ssd/pack/location/ssav/pack_extraSmall/143/ssav_path_143_132
@@ -10674,6 +10721,7 @@
 1a6f5157e2a0d /Assets/mgo/environ/object/mgo_mtbs/rail/mgob_rail001/sourceimages/mgob_rail001_hnm
 1a6fa6d3f20ff /Assets/ssd/pack/location/mafr/pack_extraSmall/140/mafr_path_140_125
 1a6fc3e2c864b /Assets/tpp/environ/object/mother_base/bucket/mtbs_bckt001/sourceimages/mtbs_bckt001_sbm
+1a709597e3947 /Assets/tpp/pack/ui/lang/lang_tpp_event_item_kor
 1a711d85d5740 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_rock002/sourceimages/cm_gntn_rock002_srm
 1a7164193b617 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_sgbd003/sourceimages/cm_mtbs_sgbd003_hnm
 1a716db782200 /Assets/ssd/pack/location/mafr/pack_extraSmall/134/mafr_path_134_135
@@ -11269,6 +11317,7 @@
 1b02d6cf2659a /Assets/tpp/common_source/environ/mother_base/cm_mtbs_gate003/sourceimages/cm_mtbs_gate003_b2_bsm
 1b032462ae47f /Assets/mgo/pack/player/avatar/deform/pldfrm_avf0_type4_v00
 1b03325b7d303 /Assets/tpp/weapon/sld/Pictures/sd01_main0_def_srm
+1b033f667f84 /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_103
 1b035216a50c3 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_crto001/sourceimages/cm_gntn_crto001_nrm
 1b03612c7c233 /Assets/tpp/ui/texture/EquipIcon/supportweapon/ui_swp_fulton_00_10_alp
 1b03bad5f6c9d /Assets/tpp/pack/location/mafr/pack_small/120/mafr_120_103
@@ -11561,6 +11610,7 @@
 1b45946681f84 /Assets/mgo/chara/avm/Pictures/hair/avf_hair0_a0_rd0_bsm_alp
 1b460c385f90d /Assets/tpp/environ/object/mother_base/antenna/mtbs_antn008/sourceimages/mtbs_antn008_c18_bsm
 1b465c69e1ca5 /Assets/mgo/pack/player/fova/tes_m01
+1b466b4da7dd3 /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_106
 1b467db15d583 /Assets/tpp/common_source/fmtr/terrain_decal/afghanistan/cm_afgh_td_road018/sourceimages/cm_afgh_td_road018_srm
 1b468ad21724d /Assets/tpp/pack/location/mafr/pack_small/118/mafr_118_163
 1b46d241cdd9c /Assets/tpp/pack/fova/chara/hrs/hrs0_v03_m03_c03
@@ -11636,6 +11686,7 @@
 1b57fa6d9e2ea /Assets/tpp/environ/object/afghanistan/pot/afgh_pott003/sourceimages/afgh_pott003_srm
 1b597543eee82 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall022/sourceimages/cm_mtbs_wall022_nrm
 1b59b0dd21420 /Assets/tpp/chara/chi/Pictures/chi1_hair0_def_bsm_alp
+1b59ebe545fc8 /Assets/mgo/environ/object/mgo_afgh/chair/mgoa_char001/sourceimages/mgoa_char001_nrm
 1b5a46810b61d /Assets/tpp/chara/dds/Pictures/dds1_eqip0_def_bsm
 1b5aabb025674 /Assets/tpp/pack/location/mafr/pack_small/113/mafr_113_109
 1b5b49a2b872e /Assets/tpp/environ/object/mother_base/girder/mtbs_grdr001/sourceimages/mtbs_grdr001_bsm
@@ -11717,6 +11768,7 @@
 1b6b331b57ac3 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall036/sourceimages/cm_afgh_wall036_v4_bsm
 1b6b375742374 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_arcn002/sourceimages/cm_mtbs_arcn002_nrm
 1b6b540e9e9f3 /Assets/tpp/pack/collectible/chimera/barrel/ba01_main5_def_v00
+1b6b74db4ee6b /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_103
 1b6c13ca9c0b9 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_7_4_h
 1b6c149f16acf /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/118/mafr_slod0_118_152
 1b6c49628464a /Assets/tpp/pack/location/mafr/pack_small/153/mafr_153_107
@@ -12547,6 +12599,7 @@
 1c3131cb451c4 /Assets/tpp/ui/texture/StaffImage/ui_face_392_2
 1c31c8a195521 /Assets/ssd/pack/location/mafr/pack_extraSmall/143/mafr_path_143_120
 1c31f12f31a9c /Assets/tpp/mecha/shl/Pictures/shl0_main0_def_bsm
+1c33753e8c1a4 /Assets/tpp/pack/ui/lang/lang_tpp_fob_chn
 1c33c4da3ce78 /Assets/tpp/pack/location/mafr/pack_small/101/mafr_101_163
 1c33d3d60f64d /Assets/tpp/common_source/environ/mother_base/cm_mtbs_deck001/sourceimages/cm_mtbs_deck001_ti_srm
 1c3440e9be352 /Assets/tpp/pack/location/afgh/pack_small/116/afgh_116_117
@@ -12573,6 +12626,7 @@
 1c394eeda29e5 /Assets/tpp/ui/texture/EquipIcon/arm/ui_arm_sna0_arm0_option_alp
 1c3968e33f718 /Assets/tpp/pack/player/avatar/body/plfova_sna1_main0_skin0_c02
 1c39aee8e4bdb /Assets/tpp/chara/mnt/Pictures/mnt0_wmsk0_def_srm
+1c3a52c7dc535 /Assets/mgo/pack/location/afn0/pack_dynamic/freeplay/dynamic_fp_afn0
 1c3a616f751f1 /Assets/tpp/pack/location/mafr/pack_small/126/mafr_126_123
 1c3a7bcb22118 /Assets/tpp/environ/object/guantanamo/machine/gntn_mchn001/sourceimages/gntn_mchn001_sw_nrm
 1c3a7e495e076 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall007/sourceimages/cm_mtbs_wall007_vd_srm
@@ -12621,6 +12675,7 @@
 1c469d24c792b /Assets/tpp/chara/sna/Pictures/sna0_face4_def_srm
 1c47251555164 /Assets/ssd/chara/chest_rig/Pictures/rgm2_main0_def_srm
 1c4732ec37258 /Assets/tpp/environ/object/afghanistan/sofa/afgh_sofa006/sourceimages/afgh_sofa006_nrm
+1c473cb30edcb /Assets/tpp/ui/texture/Chapter/terop_chapter_1_kor_alp_nmp
 1c47a6f36c055 /Assets/tpp/ui/Subtitles/subp/EngVoice/ItaText/s10030
 1c47d09146596 /Assets/mgo/ui/texture/EquipIcon/color/com_c24
 1c47fa82925f4 /Assets/tpp/weapon/asr/Pictures/ar02_isig0_def_mtm
@@ -13068,6 +13123,7 @@
 1cb6f95bee23f /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_210_h_alp
 1cb71761ab603 /Assets/tpp/chara/dlg/Pictures/res1_main0_def_f_c00_bsm
 1cb73148f8a92 /Assets/tpp/pack/location/mafr/pack_small/131/mafr_131_147
+1cb780714e55d /Assets/tpp/ui/texture/Chapter/terop_chapter_3_kor_alp_nmp
 1cb7dcaf00ce7 /Assets/tpp/environ/object/guantanamo/heliport/gntn_hlpr001/sourceimages/gntn_hlpr001_pb_srm
 1cb7fccfd8673 /Assets/mgo/pack/player/fova/com_t10_c02
 1cb86b43b7bd7 /Assets/tpp/pack/location/afgh/pack_small/156/afgh_156_147
@@ -13316,6 +13372,7 @@
 1cf1aa2ffed3b /Assets/tpp/pack/mission2/online/o50050/o50050_area_ly073_cl06
 1cf1f8ba116ec /Assets/ssd/pack/location/afgh/pack_extraSmall/143/afgh_path_143_130
 1cf1ff6ddd631 /Assets/tpp/ui/texture/Lyric/lyric_a_25_alp_nmp
+1cf20bf3fa043 /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_104
 1cf20e61eb54a /Assets/tpp/common_source/environ/middle_africa/cm_mafr_dirt005/sourceimages/cm_mafr_dirt005_va_nrm
 1cf219f8a2f99 /Assets/tpp/pack/location/mafr/pack_small/157/mafr_157_143
 1cf25fb3f4768 /Assets/tpp/pack/location/mafr/pack_small/143/mafr_143_153
@@ -13421,8 +13478,10 @@
 1d0b68794384a /Assets/sh/environ/object/shsb/bath/shsb_bath001/sourceimages/shsb_bath001_of_def_nrm
 1d0bd811d6078 /Assets/tpp/pack/location/mafr/pack_small/143/mafr_143_137
 1d0c0bed144d4 /Assets/tpp/environ/object/afghanistan/house/afgh_hous032/sourceimages/afgh_hous032_c3_bsm
+1d0c3df395651 /Assets/mgo/pack/ui/lang/lang_default_data_kor
 1d0c6822a5140 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/116/afgh_slod0_116_120
 1d0c727c4cae9 /Assets/tpp/weapon/sit/Pictures/st08_main0_def_nrm
+1d0d1a7ad32a0 /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_101
 1d0dec734fdaa /Assets/tpp/environ/object/mother_base/light/mtbs_lght003/sourceimages/mtbs_lght003_c16_bsm_alp
 1d0e15eb1291 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/132/afgh_slod0_132_128
 1d0e1d57194ac /Assets/ssd/pack/location/afgh/pack_small/116/afgh_116_164
@@ -13588,6 +13647,7 @@
 1d3487d9b1f8d /Assets/tpp/pack/location/mafr/pack_small/136/mafr_136_134
 1d34ffc4af6e8 /Assets/ssd/chara/chest_rig/Pictures/rgm16_main0_def_lbm
 1d35798524fa8 /Assets/mgo/chara/rec_chest/Pictures/rec4_main0_def_nrm
+1d35a5fa91cdb /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_106
 1d35ce88a374d /Assets/ssd/pack/location/afgh/pack_small/145/afgh_145_130
 1d35d557e039f /Assets/tpp/pack/soldier/reinforce/reinforce_veh_west_wav_can_a
 1d35d715eb488 /Assets/ssd/ui/texture/Avatar_mgo/deco/ui_avatar_f_preset_deco_10
@@ -13692,7 +13752,9 @@
 1d4ce888065a3 /Assets/ssd/pack/location/afgh/pack_small/146/afgh_146_163
 1d4d90d6b3073 /Assets/ssd/level_asset/defense_game/savannah/c20730_quest_01
 1d4dcd6c7144c /Assets/tpp/pack/location/mafr/pack_small/118/mafr_118_108
+1d4e02d1276ac /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_105
 1d4e458bccd4 /Assets/tpp/ui/texture/map/map_afgh/height_divide/afgh_hgt_b_dv_01_05_clp_alp
+1d4f3927c9ce7 /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_104
 1d4fb7295a0e1 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall064/sourceimages/cm_afgh_wall064_nrm
 1d507eaacb850 /Assets/mgo/ui/texture/title/ui_title_10200_c_alp
 1d50ae2726b4 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/128/afgh_slod0_128_140
@@ -13801,6 +13863,7 @@
 1d68717be5e4d /Assets/tpp/environ/object/mother_base/crane/mtbs_cran001/sourceimages/mtbs_cran001_va_c14_bsm
 1d68c51a4f5b /Assets/tpp/chara/dlc/Pictures/dlc1_chst0_def_srm
 1d695a0a16c7c /Assets/tpp/common_source/environ/mother_base/cm_mtbs_ctwk002/sourceimages/cm_mtbs_ctwk002_vc_srm
+1d69631db157f /Assets/mgo/pack/location/afda/pack_small/102/afda_102_106
 1d698df15d47d /Assets/ssd/pack/location/afgh/pack_extraSmall/139/afgh_path_139_137
 1d6a12ed8c00a /Assets/ssd/pack/location/mafr/pack_extraSmall/134/mafr_path_134_124
 1d6a5829640c7 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wrtx001/sourceimages/strm_wrtx/cm_afgh_wrtx001X06Z03
@@ -13827,6 +13890,7 @@
 1d703e5cf9e24 /Assets/ssd/pack/location/mafr/pack_extraSmall/135/mafr_path_135_119
 1d70621ca37f0 /Assets/tpp/chara/ddg/Pictures/ddg0_teeth_bsm
 1d706dfa7b165 /Assets/mgo/script/Matchmaking
+1d70c5eb491fa /Assets/mgo/pack/ui/lang/lang_mgo_staff_credit_chn
 1d70cd2921dd9 /Assets/tpp/pack/location/afgh/pack_small/121/afgh_121_149
 1d70cda6258af /Assets/tpp/pack/environ/stagelow/mafr/small_lod1/108/mafr_slod1_108_104
 1d710388a185 /Assets/ssd/pack/location/mafr/pack_extraSmall/148/mafr_path_148_134
@@ -14317,6 +14381,7 @@
 1dea496457486 /Assets/tpp/environ/object/afghanistan/wall/afgh_wall008/sourceimages/afgh_wall008_br_srm
 1dea7508ca0d3 /Assets/tpp/pack/location/afgh/pack_extraSmall/113/afgh_path_113_117
 1deaa9c7784a6 /Assets/tpp/common_source/environ/cyprus/cm_cypr_crtn001/sourceimages/cm_cypr_crtn001_nrm
+1deadfcd9556 /Assets/mgo/pack/location/afda/pack_small/101/afda_101_108
 1deae507ad612 /Assets/tpp/pack/location/afgh/pack_small/147/afgh_147_115
 1deafe1829666 /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_bb_srm
 1deb30fb57d13 /Assets/tpp/weapon/hag/Pictures/hg01_main3_clv_c00_bsm
@@ -14363,6 +14428,7 @@
 1df306904021a /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_42_l_alp
 1df3437f05e1c /Assets/tpp/pack/location/mafr/pack_small/149/mafr_149_137
 1df3801388af1 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_dtch002/sourceimages/cm_mtbs_dtch002_hnm
+1df3a6c7fea48 /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_105
 1df41d6038a3e /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall021/sourceimages/cm_mtbs_wall021_vd_c01_bsm
 1df45f86ff1cf /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/132/mafr_slod0_132_138
 1df4b5402d1e7 /Assets/tpp/weapon/bar/Pictures/ba00_main1_cam_lbm
@@ -15224,6 +15290,7 @@
 1ec6c30376a2e /Assets/ssd/chara/npc/Pictures/npc17_face0_def_srm
 1ec6f7a4fb7ad /Assets/tpp/ui/Font/Font_emb_h_alp
 1ec6f99849e36 /Assets/tpp/common_source/chara/cm_head/Pictures/cm_berd0_a3_br0_trm
+1ec7322c25529 /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_104
 1ec7b35e060a0 /Assets/tpp/pack/location/mafr/pack_small/114/mafr_114_112
 1ec825347fbae /Assets/sh/environ/object/shsb/bath/shsb_bath001/sourceimages/shsb_bath001_of_def_bsm
 1ec8ac483d6de /Assets/tpp/pack/mission2/quest/afgh/field/field_q80020
@@ -15399,6 +15466,7 @@
 1eed373644c88 /Assets/tpp/weapon/grp/Pictures/gp03_main0_cam_lbm
 1eed99b6c1fa4 /Assets/tpp/pack/location/mafr/pack_extraSmall/142/mafr_path_142_133
 1eeda0b09251e /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/144/mafr_slod0_144_108
+1eedceceec5c5 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_107
 1eede25c68f9f /Assets/tpp/pack/location/afgh/pack_small/144/afgh_144_120
 1eee36e56519b /Assets/tpp/ui/Subtitles/subp/EngVoice/ItaText/s10150
 1eee4a7337596 /Assets/tpp/pack/location/afgh/pack_small/146/afgh_146_150
@@ -15420,6 +15488,7 @@
 1ef24a011466b /Assets/tpp/ui/texture/map/map_mafr/height_divide/mafr_hgt_dv_05_04_clp_alp
 1ef2e94891b42 /Assets/tpp/pack/location/mafr/pack_small/153/mafr_153_138
 1ef30fb27df24 /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/140/afgh_slod1_140_116
+1ef30fc74cf58 /Assets/tpp/pack/ui/lang/lang_tpp_system_ps3_kor
 1ef3bfef3c612 /Assets/tpp/ui/texture/EquipIcon/suit/ui_st_sna0_c48_alp
 1ef3e1b94d92f /Assets/tpp/environ/object/afghanistan/generator/afgh_gnrt002/sourceimages/afgh_gnrt002_mc_bsm
 1ef3e2622fed /Assets/tpp/pack/location/mafr/pack_extraSmall/124/mafr_path_124_138
@@ -15949,6 +16018,7 @@
 1f7a90fef61e0 /Assets/tpp/pack/location/afgh/pack_small/137/afgh_137_105
 1f7aa3b5443e9 /Assets/tpp/ui/texture/WeaponPartsIcon/barrel/ui_wpp_ba03_main1_def_alp
 1f7ad5b1237f6 /Assets/tpp/pack/location/afgh/pack_small/126/afgh_126_106
+1f7b7e22dc6c5 /Assets/mgo/environ/object/mgo_gntn/toilet/mgog_tlet001/sourceimages/mgog_tlet001_nw_srm
 1f7bb935a7046 /Assets/tpp/sound/external/tape/tp_m_10070_08
 1f7cb3624c95e /Assets/tpp/weapon/sup/Pictures/su04_main1_def_c00_bsm
 1f7cc12ecb8e2 /Assets/ssd/pack/environ/stagelow/afgh/small_lod0/150/afgh_slod0_150_132
@@ -16146,6 +16216,7 @@
 1fafe3e7fbcdd /Assets/tpp/pack/location/afgh/pack_small/136/afgh_136_119
 1fafecc12a53b /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall007/sourceimages/cm_mtbs_wall007_vf_c02_bsm
 1faff131cebc6 /Assets/ssd/pack/location/afgh/pack_extraSmall/120/afgh_path_120_136
+1fb089e61d04e /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_108
 1fb119a8ffa9 /Assets/tpp/pack/location/afgh/pack_small/162/afgh_162_136
 1fb16485657c2 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_72_l_alp
 1fb198eef0e9c /Assets/tpp/environ/object/cyprus/window_frame/cypr_wdfm001/sourceimages/cypr_wdfm001_srm
@@ -16336,6 +16407,7 @@
 1fdca919ce4e9 /Assets/ssd/pack/ui/subtitles/JpnVoice/GerText/k40020_subtitles
 1fdcdb6a2a70b /Assets/tpp/environ/object/afghanistan/barricade/afgh_brrc002/sourceimages/afgh_brrc002_cc_nrm
 1fdd7ff533fbb /Assets/ssd/demo/demo_stream/p01_000120
+1fdd83752ff0 /Assets/tpp/ui/texture/Chapter/terop_chapter_4_kor_alp_nmp
 1fde136a9f0bc /Assets/tpp/common_source/environ/afghanistan/cm_afgh_clff002/sourceimages/cm_afgh_clff002_v5_bsm
 1fde5b4245092 /Assets/tpp/pack/location/mafr/pack_small/150/mafr_150_135
 1fdec99e9ddbc /Assets/ssd/chara/body/Pictures/bdm4_main0_def_dtm
@@ -16530,6 +16602,7 @@
 201102705e18f /Assets/tpp/environ/object/afghanistan/road/afgh_road003/sourceimages/afgh_road003_w1_lbm
 20110c9cf396 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall065/sourceimages/cm_afgh_wall065_nrm
 20114926adec4 /Assets/tpp/pack/location/mafr/pack_extraSmall/147/mafr_path_147_113
+2011ddf68b70d /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_101
 2011eca3ec226 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_16_h_alp
 201227916921b /Assets/tpp/common_source/fmtr/decal/middle_africa/cm_mafr_dc_pddl002/sourceimages/cm_mafr_dc_pddl002_bsm_alp
 20128d383963c /Assets/mgo/pack/player/fova/com_c58
@@ -16564,6 +16637,7 @@
 201abe001263a /Assets/tpp/sound/external/tape/tp_bgm_11_15
 201b16dba917c /Assets/ssd/pack/npc/parts/npc_parts_aerial_normal
 201b3a993576d /Assets/tpp/common_source/fmtr/decal/mother_base/cm_mtbs_dc_sign002/sourceimages/cm_mtbs_dc_sign002_va_bsm_alp
+201b3b9253b2b /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_107
 201b5c4427f70 /Assets/tpp/pack/location/mafr/pack_small/158/mafr_158_153
 201b7889b872 /Assets/tpp/pack/collectible/fova/stock/hg02_stck0_def_clv
 201bb1c174347 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_3_1_q
@@ -16610,12 +16684,15 @@
 2025d8c9de384 /Assets/tpp/pack/location/mafr/pack_extraSmall/127/mafr_path_127_135
 2025f0398d53f /Assets/tpp/chara/sna/Pictures/sna1_main0_body_c02_bsm
 2025ff1efe38c /Assets/tpp/environ/superlow/mtbs/unique/uq0050/sourceimages/spl_mtbs_uq0050_bs_c12_bsm
+202685a5afeb /Assets/mgo/common_source/ui/common_texture/ui_DNIcon_alp
 202688108e54 /Assets/tpp/environ/object/afghanistan/hole/afgh_hole001/sourceimages/afgh_hole001_sn_bsm
 2026bd3d25b5c /Assets/tpp/pack/location/mafr/pack_small/133/mafr_133_123
 2027291248fd2 /Assets/tpp/common_source/fmtr/decal/cyprus/cm_cypr_dc_blod001/sourceimages/cm_cypr_dc_blod001_vc_srm
 20273c8f0302b /Assets/tpp/pack/collectible/chimera/barrel/ar02_barl0_def_v00
 2027a400df0b4 /Assets/tpp/pack/collectible/chimera/magazine/am07_main5_def_v00
+2027e3da974e4 /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_103
 202866b314307 /Assets/tpp/pack/location/afgh/pack_small/111/afgh_111_147
+2029031ca65fe /Assets/mgo/environ/object/mgo_afgh/chair/mgoa_char001/sourceimages/mgoa_char001_mtm
 2029420931ed9 /Assets/tpp/pack/location/afgh/pack_small/148/afgh_148_110
 202987e4a95e5 /Assets/tpp/ui/texture/StaffImage/ui_face_129_2
 2029e67b14634 /Assets/ssd/pack/environ/stagelow/afgh/small_lod0/138/afgh_slod0_138_150
@@ -16921,6 +16998,7 @@
 207026c179d28 /Assets/tpp/ui/texture/StaffImage/ui_face_373_1
 20702be91132f /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_29_h_alp
 20703de54cf03 /Assets/tpp/pack/environ/stagelow/mafr/small_lod1/120/mafr_slod1_120_124
+20709f856e4a /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_106
 2070a9fd0049b /Assets/tpp/chara/dct/Pictures/dct0_face2_cov_bsm
 2070d1002c78e /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/144/mafr_slod0_144_160
 2070f3805e3d8 /Assets/tpp/environ/object/mother_base/heliport/mtbs_hlpr001/sourceimages/mtbs_hlpr001_nt_c01_bsm_alp
@@ -16965,6 +17043,7 @@
 2078de9d02b5c /Assets/tpp/pack/collectible/chimera/barrel/hg06_barl2_def_v00
 207912e4db815 /Assets/ssd/pack/npc/gameobject/npc_gameobject_aerial
 20792d3c44a19 /Assets/tpp/ui/texture/EquipIcon/npc/ui_wp_west_ar_030_alp
+2079c32d661cd /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_101
 2079c5a938bc /Assets/ssd/environ/object/ssd_afgh/crystal/ssda_crys002/sourceimages/ssda_crys002_me_bsm_alp
 2079c7e50a997 /Assets/mgo/pack/mission/player_add_parts
 2079cff94dbda /Assets/tpp/environ/object/cyprus/grass/cypr_grss013/sourceimages/cypr_grss013_bsm_alp
@@ -17219,6 +17298,7 @@
 20b5ae696fc7d /Assets/tpp/environ/object/afghanistan/building/afgh_buld003/sourceimages/afgh_buld003_t6_bsm
 20b60643b03f4 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_grvl004/sourceimages/cm_afgh_grvl004_v4_bsm
 20b61de901d07 /Assets/tpp/pack/collectible/chimera/magazine/hg06_ammo1_def
+20b677af69447 /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_102
 20b718091b558 /Assets/ssd/pack/ui/subtitles/EngVoice/JpnText/common_subtitles
 20b71826b5d0f /Assets/tpp/pack/location/afgh/pack_small/112/afgh_112_140
 20b7370752ffb /Assets/tpp/pack/location/afgh/pack_small/148/afgh_148_148
@@ -17591,6 +17671,7 @@
 210f049d8364e /Assets/tpp/pack/location/mafr/pack_extraSmall/144/mafr_path_144_130
 210f605780e48 /Assets/tpp/pack/player/fova/plfova_sna0_main1_c27
 210f688f1c58b /Assets/ssd/pack/npc/gameobject/npc_gameobject_mimic_8c
+210faebea5315 /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_108
 21103caa063e5 /Assets/tpp/weapon/sup/Pictures/su01_main0_def_c00_bsm
 211049c9061d8 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_brbw002/sourceimages/cm_gntn_brbw002_bsm_alp
 211089861138a /Assets/tpp/effect/vfx_pic/splash/fx_splwtr28_ks_alp_clp
@@ -17744,6 +17825,7 @@
 2131e11466777 /Assets/tpp/environ/object/mother_base/bridge/mtbs_brdg001/sourceimages/mtbs_brdg001_wc_c01_bsm
 21320af7d13d9 /Assets/tpp/pack/location/mafr/pack_small/162/mafr_162_141
 21321e40c4c0d /Assets/tpp/common_source/environ/mother_base/cm_mtbs_cran001/sourceimages/cm_mtbs_cran001_vb_bsm
+21324f8f8e2be /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_101
 213273eff9ba2 /Assets/tpp/pack/location/mafr/pack_small/155/mafr_155_145
 2132b502b381a /Assets/tpp/environ/object/middle_africa/bridge/mafr_brdg004/sourceimages/mafr_brdg004_01_srm
 21330d90cd4bb /Assets/tpp/item/dia/Pictures/dia1_main0_def_hgm
@@ -18106,6 +18188,7 @@
 218a56e4390f1 /Assets/ssd/pack/location/afgh/pack_extraSmall/132/afgh_path_132_135
 218a6ceb492ac /Assets/mgo/pack/location/afn0/pack_small/104/afn0_104_101
 218a8d259a1f /Assets/mgo/ui/texture/EquipIcon/gear/inb_m03_alp
+218a916470cef /Assets/tpp/font/font_def_chn
 218ac7d9a21b0 /Assets/tpp/pack/fova/mecha/mgm/mgm_pfcl_c02
 218af0598e5a /Assets/sh/environ/object/shsb/barricade/shsb_brrc002/sourceimages/shsb_brrc002_bsm
 218b26248a80a /Assets/tpp/pack/collectible/fova/barrel/ba00_main2_def
@@ -18353,6 +18436,7 @@
 21c5af80ad19a /Assets/tpp/weapon/snr/Pictures/sr00_main0_def_mtm
 21c5cc58a3f23 /Assets/tpp/chara/ber/Pictures/ber0_body0_def_c01_bsm_alp
 21c5d999cb527 /Assets/ssd/demo/demo_stream/p01_000021
+21c6413b5c28f /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_103
 21c655b31ba4e /Assets/tpp/weapon/mzl/Pictures/mz27_main1_def_c00_bsm
 21c6a56d062df /Assets/ssd/chara/arm/Pictures/arm18_main0_def_nrm
 21c6cb415bccd /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_5_4_t
@@ -18560,6 +18644,7 @@
 2203191749cf6 /Assets/tpp/chara/avm/Pictures/body/avf0_body0_def_c02_bsm
 2203309a34bec /Assets/tpp/ui/texture/StaffImage/ui_face_464_2
 220424af1e377 /Assets/mgo/chara/cmn_suit/Pictures/cmn0_main0_def_c03_bsm
+2204300fe8a0b /Assets/tpp/pack/ui/lang/lang_tpp_challenge_task_kor
 220455c2e5a36 /Assets/tpp/weapon/asr/Pictures/ar02_barl7_def_srm
 2204744cc793e /Assets/mgo/pack/mission/avatar_ui_data
 2204805722ccd /Assets/tpp/environ/object/afghanistan/bottle/afgh_bttl001/sourceimages/afgh_bttl001_bsm
@@ -18829,6 +18914,7 @@
 2245d54310b41 /Assets/tpp/ui/texture/map/map_afgh/photo_divide/afgh_pht_dv_08_05_clp_alp
 224600608a5c2 /Assets/ssd/pack/location/afgh/pack_extraSmall/133/afgh_path_133_162
 22462fefec823 /Assets/mgo/pack/location/cuba/pack_dynamic/attack/dynamic_attack_cuba_config2
+224641b9c05ca /Assets/mgo/pack/location/afda/pack_small/108/afda_108_106
 2246489a7491d /Assets/ssd/pack/location/mafr/pack_extraSmall/144/mafr_path_144_136
 224668a23a0ba /Assets/tpp/pack/collectible/chimera/receiver/hg02_main0_def_v00
 22466e1d59642 /Assets/tpp/pack/location/mafr/pack_small/101/mafr_101_109
@@ -18840,6 +18926,7 @@
 224886aa13ec3 /Assets/tpp/environ/object/guantanamo/stepladder/gntn_stpl003/sourceimages/gntn_stpl003_cs_srm
 2248ce9fcbd19 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_ctwk003/sourceimages/cm_mtbs_ctwk003_vb_bsm
 2248d0a73ccb5 /Assets/tpp/environ/object/middle_africa/mountain/mafr_mntn001/sourceimages/mafr_mntn001_bsm
+22490803bdfe2 /Assets/tpp/pack/ui/ui_player_motion
 224908797f152 /Assets/tpp/environ/object/cyprus/chair/cypr_char001/sourceimages/cypr_char001_mtm
 22494cab7b923 /Assets/tpp/pack/location/mafr/pack_small/146/mafr_146_104
 2249b0e6abf58 /Assets/tpp/script/lib/TppGVars
@@ -19060,10 +19147,12 @@
 2279d1c9dec5e /Assets/ssd/pack/location/afgh/pack_small/132/afgh_132_152
 227a6c1d896bc /Assets/mgo/ui/texture/title/ui_title_10030_b_alp
 227afdc9793ff /Assets/tpp/chara/chd/Pictures/chd0_pant0_def_c00_lym
+227b09bd6bb7b /Assets/mgo/environ/object/mgo_gntn/truck/mgog_trck001/sourceimages/mgog_trck001_glas0_srm
 227bb1dc3dc2 /Assets/ssd/sound/asset/EngVoice/vox_powc_fml
 227bda6d8ffa8 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_grdr001/sourceimages/cm_mtbs_grdr001_hnm
 227ca4c11f77e /Assets/ssd/pack/location/mafr/pack_small/139/mafr_139_113
 227cb14782019 /Assets/ssd/pack/location/mafr/pack_small/123/mafr_123_132
+227d1abdee6fc /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_101
 227d6a3f005b /Assets/tpp/pack/location/afgh/pack_small/123/afgh_123_161
 227d75cfe9b1c /Assets/tpp/ui/texture/EquipIcon/suit/ui_st_sna0_c45_alp
 227dbc6f77ad0 /Assets/mgo/environ/object/mgo_mtbs/iron_box/mgob_irbx001/sourceimages/mgob_irbx001_bsm
@@ -19242,6 +19331,7 @@
 22aa57155aa57 /Assets/tpp/pack/fova/chara/hrs/hrs0_v02_m02_c02
 22aa7dcc12414 /Assets/tpp/chara/chd/Pictures/chd1_main1_def_lbm
 22ab17e8a8c4e /Assets/tpp/pack/location/afgh/pack_small/120/afgh_120_130
+22ab6fbaef63e /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_102
 22ab8f98dd8ea /Assets/tpp/pack/location/afgh/pack_small/129/afgh_129_108
 22abe150744ae /Assets/tpp/environ/object/afghanistan/chair/afgh_char003/sourceimages/afgh_char003_nrm
 22abf67171f82 /Assets/tpp/pack/location/mafr/pack_small/114/mafr_114_127
@@ -19273,6 +19363,7 @@
 22b0eb30ca9e6 /Assets/ssd/environ/object/ssd_afgh/crystal/ssda_crys002/sourceimages/ssda_crys002_ba_srm
 22b176d565b9c /Assets/mgo/pack/location/afn0/pack_small/104/afn0_104_102
 22b1779c7df70 /Assets/tpp/pack/mission2/story/s10115/s10115_area_ly003
+22b2b1b26ee6a /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_106
 22b2cd8e55709 /Assets/tpp/pack/ui/subtitles/JpnVoice/JpnText/s10240_subtitles
 22b2e6c2c8f0c /Assets/ssd/pack/location/mafr/pack_small/156/mafr_156_124
 22b383bd651c2 /Assets/tpp/environ/object/afghanistan/pipe/afgh_pipe007/sourceimages/afgh_pipe007_ir_bsm
@@ -19616,6 +19707,7 @@
 23015af2889fb /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_gr001_bsm
 23018d3789ccf /Assets/tpp/pack/location/afgh/pack_extraSmall/141/afgh_path_141_131
 230197579d6de /Assets/ssd/pack/location/afgh/pack_extraSmall/130/afgh_path_130_138
+2301b7e40caf5 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_104
 2302a37daa442 /Assets/tpp/pack/ui/subtitles/JpnVoice/EngText/h40010_subtitles
 230336252372d /Assets/tpp/weapon/smg/Pictures/sm00_main0_def_c00_bsm
 230393861c13c /Assets/tpp/pack/fova/mecha/all/mfv_camo_c02
@@ -19708,6 +19800,7 @@
 231820041029f /Assets/ssd/script/lib/TppStory
 2318534a3d236 /Assets/tpp/sound/asset/bgm_s10054
 2318b565cd6bc /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall001/sourceimages/cm_mtbs_wall001_vd_c14_bsm
+2318e18441393 /Assets/mgo/environ/object/mgo_mafr/ship/mgom_ship001/sourceimages/mgom_ship001_flor017_bsm
 23194addce253 /Assets/ssd/pack/location/afgh/pack_small/142/afgh_142_137
 2319645edcef6 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/110/afgh_slod0_110_108
 2319683bc9303 /Assets/tpp/weapon/hag/Pictures/hg06_barl5_def_c00_bsm
@@ -20644,6 +20737,7 @@
 2402cc01f48c5 /Assets/tpp/environ/object/middle_africa/garbage/mafr_grbg002/sourceimages/mafr_grbg002_sbm
 2402de90b4fa8 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pllr004/sourceimages/cm_mtbs_pllr004_c09_bsm
 2403f1585eec3 /Assets/tpp/pack/collectible/fova/color/wfv_camo_c83
+2403ff06cfd25 /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_108
 2404040529d31 /Assets/tpp/weapon/hag/Pictures/hg06_main1_cam_srm
 2404e40f4e654 /Assets/mgo/effect/vfx_pic/blood/fx_bldmrk02n_su_alp_clp
 24054feb30695 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall027/sourceimages/cm_afgh_wall027_nrm
@@ -20777,6 +20871,7 @@
 24235dd766f69 /Assets/tpp/chara/dds/Pictures/dds3_main0_def_c10_bsm
 2423db343e166 /Assets/tpp/demo/demo_stream/p51_010030
 2424395339cc0 /Assets/ssd/pack/player/fova/hats/hat_f20
+242533bea578d /Assets/tpp/pack/ui/lang/lang_tpp_event_item_chn
 2425bd113e205 /Assets/tpp/chara/nin/Pictures/nin0_face0_def_bsm_clp
 2425bfa4d80e0 /Assets/tpp/common_source/environ/cyprus/cm_cypr_tree001/sourceimages/cm_cypr_tree001_v1_bsm
 2425c59241d90 /Assets/tpp/pack/location/mafr/pack_small/147/mafr_147_147
@@ -20876,6 +20971,7 @@
 243cd85f8941a /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_2_1_m
 243cf9255a939 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_1300_h_alp
 243d140d362b3 /Assets/tpp/environ/object/cyprus/tree/cypr_tree005/sourceimages/cypr_tree005_srm
+243d18286291a /Assets/mgo/environ/object/mgo_mafr/tank/mgom_tank001/sourceimages/mgom_tank001_v2_bsm
 243d1d9bb7a2c /Assets/tpp/environ/object/mother_base/crane/mtbs_cran005/sourceimages/mtbs_cran005_vb_srm
 243d229d630b7 /Assets/mgo/pack/location/afn0/pack_small/105/afn0_105_105
 243d6cd757e35 /Assets/ssd/pack/mission/quest/afgh/village/village_q11911
@@ -21134,6 +21230,7 @@
 2477db7ab91c /Assets/mgo/pack/location/afc1/pack_small/104/afc1_104_108
 2477f90896937 /Assets/tpp/pack/location/mafr/pack_extraSmall/120/mafr_path_120_131
 2477faad62753 /Assets/tpp/environ/object/mother_base/bridge/mtbs_brdg001/sourceimages/mtbs_brdg001_wc_c03_bsm
+2478050cd467a /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_104
 247823c3bd96e /Assets/tpp/sound/external/tape/tp_m_10140_04
 24787fbcda9e0 /Assets/tpp/pack/location/afgh/pack_small/121/afgh_121_124
 247904bfac38e /Assets/tpp/pack/location/mafr/pack_extraSmall/147/mafr_path_147_137
@@ -21487,6 +21584,7 @@
 24d6c9fcaa01f /Assets/tpp/weapon/asr/Pictures/ar02_barl1_def_nrm
 24d730303e23f /Assets/mgo/mecha/mgm/Pictures/mgm2_main0_def_c00_bsm
 24d73c95fee3d /Assets/tpp/pack/location/mafr/pack_small/113/mafr_113_105
+24d7512312140 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_101
 24d7c89d4542b /Assets/mgo/chara/tec_suit/Pictures/tes0_helm1_def_bsm
 24d8304330c11 /Assets/tpp/chara/prs/Pictures/prsf_skin0_def_trm
 24d859776b6c0 /Assets/mgo/ui/texture/EquipIcon/gear/inh_m02_alp
@@ -21719,6 +21817,7 @@
 2512e7a87db9f /Assets/mgo/pack/player/fova/com_m027
 2513001db01c /Assets/tpp/environ/object/middle_africa/warehouse/mafr_wrhs001/sourceimages/mafr_wrhs001_st_srm
 251315754ef0b /Assets/tpp/pack/location/afgh/pack_luxury/afgh_luxury_141_130
+2513a6bb4233c /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_104
 2514a338ab95e /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins004/sourceimages/afgh_rins004_f2_nrm
 2514d1da176a6 /Assets/tpp/environ/object/mother_base/hatch/mtbs_htch002/sourceimages/mtbs_htch002_bsm
 25150eb3c8baa /Assets/tpp/ui/texture/Emblem/word/ui_emb_word_num_5_h_alp
@@ -21882,6 +21981,7 @@
 2539a89bfd82d /Assets/tpp/effect/vfx_pic/water/fx_wtrdrp04n_ks_alp
 2539f32273dcd /Assets/tpp/sound/external/tape/tp_m_10150_29
 2539fad2eb51b /Assets/tpp/chara/pfs/Pictures/pfs0_eqbd4_def_c00_lbm
+253a1177def45 /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_106
 253aa596417f6 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall020/sourceimages/cm_mtbs_wall020_vc_hnm
 253b2ae34b918 /Assets/tpp/pack/location/mafr/pack_small/112/mafr_112_119
 253b3940714c3 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_18_h_alp
@@ -22076,6 +22176,7 @@
 2564dcdd5820a /Assets/ssd/pack/location/afgh/pack_small/128/afgh_128_161
 2564ed24f6051 /Assets/ssd/pack/location/mafr/pack_extraSmall/155/mafr_path_155_133
 2565131bf65f0 /Assets/tpp/chara/ddg/Pictures/ddg0_item0_sub_nrm
+25652f5b99a7 /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_101
 25653e0edf385 /Assets/tpp/chara/svs/Pictures/svs0_body0_sub_nrm
 25654002b81e9 /Assets/ssd/chara/hats/Pictures/hat8_main0_def_bsm_alp
 2565c4f7b095a /Assets/tpp/pack/ui/lang/lang_tpp_challenge_task_por
@@ -22260,6 +22361,7 @@
 25900ac62b5cf /Assets/tpp/ui/texture/StaffImage/ui_face_133_2
 25900cdafbe62 /Assets/ssd/pack/player/fova/hats/hat_f19
 25906ac167702 /Assets/tpp/environ/superlow/mtbs/unique/uq0060/sourceimages/spl_mtbs_uq0060_or_c18_bsm
+2590702fc6ab5 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_106
 2590ac49604cd /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/136/afgh_slod0_136_130
 2591c2441e205 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_buld001/sourceimages/cm_gntn_buld001_rf_bsm
 2591c802b6ee4 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_irpl004/sourceimages/cm_mtbs_irpl004_c15_bsm
@@ -22704,6 +22806,7 @@
 25fadd9364163 /Assets/tpp/environ/object/afghanistan/cliff/afgh_clff027/sourceimages/afgh_clff027_s1_nrm
 25fb6292ec929 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/142/mafr_slod0_142_138
 25fb8a5fbe050 /Assets/tpp/environ/object/mother_base/desk/mtbs_desk002/sourceimages/mtbs_desk002_srm
+25fbbac82f8c3 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_108
 25fbda65be993 /Assets/tpp/pack/player/parts/plparts_ninja
 25fc1a1129060 /Assets/tpp/environ/object/mother_base/crane/mtbs_cran006/sourceimages/mtbs_cran006_bsm
 25fc35dff20ef /Assets/tpp/chara/kaz/Pictures/kaz1_body0_def_bsm
@@ -23873,6 +23976,7 @@
 2719decedb232 /Assets/ssd/pack/location/afgh/pack_extraSmall/144/afgh_path_144_158
 271b29d902a02 /Assets/tpp/environ/object/mother_base/cage/mtbs_cage001/sourceimages/mtbs_cage001_va_hnm
 271b3e00838fd /Assets/tpp/chara/avm/Pictures/body/avm0_body0_def_c03_bsm
+271b3ed403b4d /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_105
 271b584596e10 /Assets/tpp/pack/location/mafr/pack_extraSmall/140/mafr_path_140_127
 271bda1d81d75 /Assets/tpp/chara/sna/Pictures/sna2_main0_sub_bsm
 271bef8fbadff /Assets/tpp/environ/object/middle_africa/machine/mafr_mchn008/sourceimages/mafr_mchn008_srm
@@ -24519,6 +24623,7 @@
 27c236d46052f /Assets/tpp/ui/texture/StaffImage/ui_face_096_0
 27c28ee9f05cf /Assets/tpp/effect/vfx_pic/fire/fx_firanm02_mk_alp_clp
 27c2f6a23661 /Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_sr00_02_30_alp
+27c31d2fd941b /Assets/mgo/environ/object/mgo_mafr/tower/mgom_twer001/sourceimages/mgom_twer001_wl_srm
 27c364a89aade /Assets/tpp/ui/texture/StaffImage/ui_face_192_0
 27c39e245e30 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wdfm003/sourceimages/cm_mtbs_wdfm003_c06_bsm
 27c3c929f1595 /Assets/mgo/ui/texture/EquipIcon/ui_it_mgo_drum_alp
@@ -24763,6 +24868,7 @@
 2802bd7ae8284 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/124/mafr_slod0_124_130
 280349f359d48 /Assets/tpp/environ/object/guantanamo/rock/gntn_rock003/sourceimages/gntn_rock003_srm
 2803a8470d93 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_gate001/sourceimages/cm_mtbs_gate001_va_c13_bsm
+28042e8a482ef /Assets/tpp/pack/ui/lang/lang_tpp_system_ps4_kor
 28047590fa7cf /Assets/mgo/chara/rec_suit/Pictures/res0_main0_def_lbm
 28049cab621de /Assets/tpp/pack/location/mafr/pack_small/157/mafr_157_120
 2804a625d3310 /Assets/tpp/environ/object/middle_africa/tree/mafr_tree023/sourceimages/mafr_tree023_tr_nrm
@@ -24773,6 +24879,7 @@
 28052ae7a3208 /Assets/tpp/ui/texture/map/map_afgh/height_divide/afgh_hgt_dv_06_05_clp_alp
 2805a979e70b1 /Assets/tpp/pack/location/afgh/pack_small/131/afgh_131_162
 2806359cb353c /Assets/mgo/ui/texture/icons/Abilities/ui_Shield_alp
+280690a7bcaf7 /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_106
 2806b6edf2888 /Assets/tpp/pack/location/mafr/pack_small/157/mafr_157_110
 2806bd779949 /Assets/tpp/pack/location/mafr/pack_small/110/mafr_110_148
 2806d3cb14838 /Assets/tpp/ui/texture/StaffImage/ui_face_091_0
@@ -24903,6 +25010,7 @@
 282c4773d419 /Assets/tpp/environ/object/afghanistan/rubble/afgh_rbbl007/sourceimages/afgh_rbbl007_rb_bsm
 282c90e2beaaa /Assets/ssd/pack/location/afgh/pack_small/151/afgh_151_145
 282c9a21ae3c3 /Assets/tpp/pack/location/mtbs/pack_cp/mtbs_plnt0_cp04_on
+282cad77f4e46 /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_104
 282d1da66bc76 /Assets/tpp/environ/object/mother_base/floor/mtbs_flor002/sourceimages/mtbs_flor002_lbm
 282d5aa187d46 /Assets/tpp/pack/location/afgh/pack_small/153/afgh_153_107
 282d9ee98f32f /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wdfm002/sourceimages/cm_mtbs_wdfm002_va_c18_bsm
@@ -25233,6 +25341,7 @@
 28806e1a32ab9 /Assets/tpp/environ/object/middle_africa/river/mafr_rivr001/sourceimages/mafr_rivr001_wt_nrm
 2880beda54a97 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_8010_l_alp
 2880e1fe84047 /Assets/ssd/pack/mission/quest/mafr/lab/lab_q54280
+288154ab4a7f0 /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_105
 2881687f9c90c /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall021/sourceimages/cm_mtbs_wall021_vc_srm
 2881bebb1b07 /Assets/tpp/environ/superlow/mtbs/unique/uq0020/sourceimages/spl_mtbs_uq0020_hl_bsm_alp
 2881d584bb61a /Assets/tpp/environ/object/middle_africa/handrail/mafr_hndr001/sourceimages/mafr_hndr001_v3_bsm
@@ -25668,6 +25777,7 @@
 28f011f7c8de9 /Assets/tpp/environ/object/mother_base/boat/mtbs_boat001/sourceimages/mtbs_boat001_be_bsm
 28f052bc1dd9a /Assets/tpp/environ/object/middle_africa/building/mafr_buld012/sourceimages/mafr_buld012_ba_nrm
 28f1287c8e139 /Assets/tpp/pack/location/mafr/pack_small/125/mafr_125_151
+28f1697539d50 /Assets/mgo/pack/location/afda/pack_small/101/afda_101_107
 28f17e09ad765 /Assets/tpp/environ/object/afghanistan/bed/afgh_bedd002/sourceimages/afgh_bedd002_bsm
 28f25e851eaa3 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_sign003/sourceimages/cm_mtbs_sign003_srm
 28f2b046c18f4 /Assets/tpp/environ/superlow/mtbs/division/dv0100/sourceimages/spl_mtbs_dv0100_nrm
@@ -26392,6 +26502,7 @@
 29a5a5e3fbc75 /Assets/tpp/pack/location/mafr/pack_small/141/mafr_141_150
 29a5c76616f9 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins001/sourceimages/afgh_rins001_e1_srm
 29a62c125abc9 /Assets/tpp/pack/player/motion/equip/magazine/pl_mgzn_sg04
+29a664066d90b /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_102
 29a6792e7cb3d /Assets/tpp/chara/plh/Pictures/plh2_face0_def_c00_bsm
 29a67f1314299 /Assets/mgo/ui/ModelAsset/id_customize_new/Pictures/id_ItemLevel
 29a6d1765f723 /Assets/tpp/weapon/hag/Pictures/hg01_main2_cam_srm
@@ -26598,6 +26709,7 @@
 29d8d29861832 /Assets/tpp/environ/object/afghanistan/rock/afgh_rock010/sourceimages/afgh_rock010_v1_lbm
 29d9664c4f114 /Assets/ssd/pack/location/afgh/pack_small/141/afgh_141_153
 29d99d7adf1b1 /Assets/mgo/chara/rec_cloth/Pictures/rcl1_main2_def_bsm
+29d9c3e65f099 /Assets/mgo/environ/object/mgo_mafr/watchtower/mgom_wtct002/sourceimages/mgom_wtct002_nrm
 29d9c4a2485a8 /Assets/ssd/ui/texture/Avatar_mgo/base/ui_avatar_f_preset_base_24
 29d9ded464a19 /Assets/tpp/pack/location/mafr/pack_extraSmall/150/mafr_path_150_138
 29d9efba725a3 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_irpl014/sourceimages/cm_mtbs_irpl014_vb_srm
@@ -26614,6 +26726,7 @@
 29dc31cdfd4b1 /Assets/tpp/pack/location/afgh/pack_small/150/afgh_150_151
 29dc339ae1072 /Assets/ssd/pack/mission/quest/afgh/village/village_q33060
 29dc825bf5517 /Assets/ssd/pack/location/mafr/pack_extraSmall/156/mafr_path_156_134
+29dc88cf775ab /Assets/mgo/pack/location/afda/pack_small/102/afda_102_107
 29dcd47546034 /Assets/tpp/weapon/hag/Pictures/hg06_barl0_def_srm
 29dcd9af914f6 /Assets/tpp/pack/player/motion/player2_resident_motion
 29dcda703d60f /Assets/tpp/pack/location/mafr/pack_small/101/mafr_101_135
@@ -26926,6 +27039,7 @@
 2a27fbd0695d8 /Assets/tpp/environ/object/cyprus/tree/cypr_tree001/sourceimages/cypr_tree001_le_trm
 2a28478167cdf /Assets/mgo/chara/rec_head/Pictures/reh1_main0_def_bsm
 2a293712e8b06 /Assets/tpp/environ/object/afghanistan/rock/afgh_rock013/sourceimages/afgh_rock013_r2_nrm
+2a29942cb203d /Assets/mgo/pack/location/afda/pack_small/102/afda_102_101
 2a29b3005b3f9 /Assets/tpp/pack/location/mafr/pack_small/117/mafr_117_152
 2a2a527eb09e9 /Assets/tpp/environ/object/middle_africa/house/mafr_hous025/sourceimages/mafr_hous025_rb_bsm
 2a2a6c23f8f8c /Assets/tpp/environ/object/guantanamo/toolbox/gntn_tlbx001/sourceimages/gntn_tlbx001_bsm
@@ -27474,6 +27588,7 @@
 2aaac785adea3 /Assets/tpp/ui/texture/WeaponPartsIcon/muzzle/ui_wpp_mz30_main0_def_alp
 2aab025d54c6a /Assets/tpp/pack/location/mafr/pack_extraSmall/152/mafr_path_152_117
 2aab4ce97b9c3 /Assets/tpp/item/cbx/Pictures/cbx3_main0_def_lym
+2aab539fa8731 /Assets/mgo/environ/object/mgo_gntn/truck/mgog_trck001/sourceimages/mgog_trck001_glas0_bsm_alp
 2aab611f391 /Assets/tpp/ui/texture/StaffImage/ui_face_354_0
 2aabc6da9e0bc /Assets/ssd/chara/nrs/Pictures/nrs0_main0_def_nrm
 2aabf0361426 /Assets/tpp/pack/player/avatar/hair/plfova_avm_hair_b0_v00
@@ -28408,6 +28523,7 @@
 2ba57a943b84e /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall019/sourceimages/cm_mtbs_wall019_vd_c17_bsm
 2ba58f384a64e /Assets/ssd/pack/location/afgh/pack_small/132/afgh_132_154
 2ba5dfa6e8191 /Assets/tpp/pack/ui/subtitles/EngVoice/JpnText/s10140_subtitles
+2ba68010923ae /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_105
 2ba68bd77b863 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_410_l_alp
 2ba6dfd6e944c /Assets/tpp/environ/object/afghanistan/bridge/afgh_brdg004/sourceimages/afgh_brdg004_d2_nrm
 2ba7187d56249 /Assets/ssd/pack/player/fova/head/hdm19_main0_v00
@@ -29013,6 +29129,7 @@
 2c35023af5452 /Assets/ssd/pack/location/afgh/pack_small/124/afgh_124_146
 2c357fa048e9b /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_6_2_j
 2c35937592e14 /Assets/tpp/ui/texture/Resource/mecha/image/ui_vhcl_3203
+2c3599288f319 /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_102
 2c35f34c93750 /Assets/tpp/pack/location/afgh/pack_small/109/afgh_109_120
 2c367ad4ae772 /Assets/tpp/pack/location/afgh/pack_small/123/afgh_123_148
 2c369e84d1899 /Assets/tpp/environ/object/old_mother_base/wall/ombs_wall001/sourceimages/ombs_wall001_wl_srm
@@ -29361,6 +29478,7 @@
 2c8cee7b1e7f3 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_prst001/sourceimages/cm_mtbs_prst001_c10_bsm_alp
 2c8d9f384dabb /Assets/tpp/ui/ModelAsset/hud_timecig/Pictures/hud_tmcg_degital_comma_rev
 2c8de015944fa /Assets/tpp/weapon/stk/Pictures/sk00_main2_cam_lbm
+2c8e5658a37e2 /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_102
 2c8ed8493f767 /Assets/tpp/pack/collectible/fova/barrel/ba00_main6_def_cam
 2c8ef6c506c11 /Assets/tpp/environ/object/guantanamo/barricade/gntn_brrc003/sourceimages/gntn_brrc003_mtm
 2c8f47a3650a7 /Assets/tpp/pack/location/afgh/pack_small/155/afgh_155_128
@@ -29644,6 +29762,7 @@
 2ccf3ac65bfd2 /Assets/tpp/pack/location/mafr/pack_small/157/mafr_157_135
 2ccfc24ebbcc2 /Assets/ssd/environ/object/ssd_afgh/crystal/ssda_crys002/sourceimages/ssda_crys002_vi_bsm_alp
 2cd04a483452a /Assets/tpp/environ/object/guantanamo/tree/gntn_tree002/sourceimages/gntn_tree002_nrm
+2cd08fcc4e839 /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_105
 2cd107c60eafd /Assets/tpp/pack/mission2/quest/mafr/outland/outland_q11100
 2cd10a21d4da4 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/144/afgh_slod0_144_106
 2cd1806e2e8cb /Assets/tpp/environ/object/guantanamo/trash/gntn_trsh001/sourceimages/gntn_trsh001_v1_bsm
@@ -29684,6 +29803,7 @@
 2cd891ebb8f61 /Assets/tpp/ui/texture/Resource/title/image/ui_title_20
 2cd89a264fb50 /Assets/tpp/pack/location/afgh/pack_small/139/afgh_139_110
 2cd8c20d8b03c /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_1_1_m
+2cd8f734e627f /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_105
 2cd95cc91004c /Assets/mgo/level/location/afc1/block_common/afc1_common_terrain_bsm
 2cd95e5071f74 /Assets/tpp/weapon/mis/Pictures/ms02_isig1_def_srm
 2cd95fb015f6c /Assets/tpp/common_source/environ/middle_africa/cm_mafr_soil004/sourceimages/cm_mafr_soil004_nrm
@@ -29766,6 +29886,7 @@
 2ce9aeeadde3 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall009/sourceimages/cm_mtbs_wall009_c19_bsm
 2ce9dfdee893d /Assets/ssd/pack/location/afgh/pack_small/129/afgh_129_138
 2cea23971e477 /Assets/ssd/pack/location/afgh/pack_extraSmall/147/afgh_path_147_141
+2cea93c33073e /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_106
 2ceb6af079bb9 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_crnr003/sourceimages/cm_gntn_crnr003_bsm_alp
 2ceb7d10da41b /Assets/tpp/ui/texture/map/map_afgh/height_divide/afgh_hgt_b_dv_01_03_clp_alp
 2cebbce70c259 /Assets/tpp/ui/texture/WeaponPartsIcon/receiver/ui_wpp_hg10_main0_def_alp
@@ -29858,6 +29979,7 @@
 2d0275b9bc3ca /Assets/tpp/chara/pfa/Pictures/pfa0_armr2_def_srm
 2d02fe2450ecd /Assets/tpp/pack/location/afgh/pack_small/126/afgh_126_107
 2d0400770c608 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/132/mafr_slod0_132_114
+2d041b9cc1746 /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_103
 2d044099be8ef /Assets/mgo/pack/ui/MgoTitleUI
 2d044fbd4ce64 /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/156/afgh_slod1_156_144
 2d04a5c10fa7e /Assets/tpp/pack/location/mafr/pack_extraSmall/145/mafr_path_145_138
@@ -30239,6 +30361,7 @@
 2d60da69fc820 /Assets/tpp/chara/dct/Pictures/dct1_face0_def_nrm
 2d61ab10ca57b /Assets/tpp/common_source/environ/cyprus/cm_cypr_pssg001/sourceimages/cm_cypr_pssg001_ca_bsm
 2d6258a43f76b /Assets/tpp/environ/object/middle_africa/tree/mafr_tree027/sourceimages/mafr_tree027_tr_nrm
+2d627302c3119 /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_103
 2d628516d047f /Assets/tpp/common_source/ui/common_texture/cm_ui_frame_small
 2d62e4a43859 /Assets/tpp/environ/superlow/mtbs/unique/uq0010/sourceimages/spl_mtbs_uq0010_wl_c05_bsm
 2d6303c29ecdf /Assets/tpp/ui/Subtitles/subp/JpnVoice/JpnText/h40010
@@ -30357,6 +30480,7 @@
 2d7cfbbbeffb2 /Assets/tpp/pack/fova/mecha/all/mfv_camo_c17
 2d7d37640fdcf /Assets/tpp/environ/object/middle_africa/mud/mafr_mudd001/sourceimages/mafr_mudd001_md_nrm
 2d7d7bcb4531a /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/150/afgh_slod0_150_150
+2d7db519d8fc7 /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_108
 2d7dcc265ddb5 /Assets/tpp/environ/object/afghanistan/foundation/afgh_fndt005/sourceimages/afgh_fndt005_sa_lbm
 2d7e06e8f228 /Assets/tpp/ui/texture/Avatar/base/ui_avatar_preset_base_19
 2d7e5db821bb3 /Assets/mgo/pack/location/cuba/cuba
@@ -30464,6 +30588,7 @@
 2d936661b258 /Assets/tpp/pack/location/afgh/pack_small/102/afgh_102_110
 2d93a40319ea5 /Assets/tpp/pack/location/afgh/pack_small/128/afgh_128_153
 2d93fb7821ea6 /Assets/tpp/pack/location/afgh/pack_small/111/afgh_111_162
+2d940f17ca2ec /Assets/tpp/ui/texture/Chapter/terop_chapter_4_cht_alp_nmp
 2d941a1197112 /Assets/tpp/pack/location/afgh/pack_extraSmall/116/afgh_path_116_122
 2d941fd14377 /Assets/tpp/pack/location/afgh/pack_small/126/afgh_126_155
 2d943c4529d31 /Assets/tpp/pack/location/afgh/pack_small/158/afgh_158_145
@@ -30488,6 +30613,7 @@
 2d97b6532b9bd /Assets/mgo/sound/asset/w_sm01
 2d97d339fc8fc /Assets/mgo/ui/texture/EquipIcon/color/ins_c03
 2d97f660712c0 /Assets/tpp/weapon/snr/Pictures/sr02_magw0_def_srm
+2d982eacbc75e /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_108
 2d9871e8dcd1a /Assets/tpp/ui/texture/EquipIcon/suit/ui_st_swimwear_c03_alp
 2d98871c0aa5d /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pipe003/sourceimages/cm_mtbs_pipe003_c08_bsm_alp
 2d988d0a615a4 /Assets/tpp/pack/environ/stagelow/afgh/large_lod1/waterway/afgh_llod1_waterway
@@ -30636,6 +30762,7 @@
 2dbe2ad12a2fb /Assets/ssd/pack/mission/quest/afgh/field/field_q11220
 2dbe365768cb3 /Assets/tpp/environ/object/cyprus/med_equip/cypr_mdeq006/sourceimages/cypr_mdeq006_b2_srm
 2dbedccfce3dd /Assets/ssd/mecha/aut/Pictures/aut0_main0_def_srm
+2dbef1c72e186 /Assets/mgo/environ/object/mgo_mafr/tower/mgom_twer001/sourceimages/mgom_twer001_wl_mtm
 2dbf17c1994bf /Assets/tpp/common_source/chara/cm_head/Pictures/cm_m0_b2_b0_c001_srm
 2dbf30b7558b4 /Assets/tpp/ui/texture/StaffImage/ui_face_301_0
 2dbf50b8e584 /Assets/tpp/ui/Subtitles/subp/EngVoice/RusText/s10115
@@ -30779,6 +30906,7 @@
 2de53df294d28 /Assets/ssd/pack/location/afgh/pack_small/121/afgh_121_129
 2de5e3082cc02 /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/148/mafr_slod0_148_118
 2de6384407109 /Assets/ssd/pack/npc/gameobject/npc_gameobject_apk
+2de65dded02c /Assets/mgo/pack/location/afda/pack_dynamic/deathmatch/dynamic_tdmb_afda_01
 2de677f846c51 /Assets/mgo/pack/player/avatar/body/plfova_avf0_cms0_skin0_c00
 2de6b1d0507da /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/108/afgh_slod1_108_128
 2de6b4802f209 /Assets/tpp/item/pra/Pictures/pra0_main0_def_nrm
@@ -31019,6 +31147,7 @@
 2e224d3671943 /Assets/tpp/environ/object/middle_africa/flower/mafr_flwr001/sourceimages/mafr_flwr001_v2_bsm_alp
 2e224d990a3c4 /Assets/ssd/pack/location/ssav/pack_small/133/ssav_133_136
 2e22821f73947 /Assets/tpp/pack/location/afgh/pack_small/105/afgh_105_117
+2e22a5d154c40 /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_102
 2e22bd89db100 /Assets/tpp/ui/texture/StaffImage/ui_face_024_1
 2e239e97ec8bd /Assets/tpp/pack/location/afgh/pack_small/106/afgh_106_108
 2e23baeb80715 /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_l1_nrm
@@ -31171,6 +31300,7 @@
 2e46edccae507 /Assets/ssd/chara/chest_rig/Pictures/rgm15_main0_def_srm
 2e4706efb7600 /Assets/tpp/pack/ui/subtitles/JpnVoice/EngText/h40050_subtitles
 2e47084ae9d76 /Assets/tpp/common_source/fmtr/decal/afghanistan/cm_afgh_dc_mudd001/sourceimages/cm_afgh_dc_mudd001_bsm_alp
+2e471f2e2571 /Assets/mgo/environ/object/mgo_mafr/tower/mgom_twer001/sourceimages/mgom_twer001_wl_bsm
 2e4749ad00018 /Assets/tpp/pack/ui/subtitles/EngVoice/ItaText/s10082_subtitles
 2e476729bdf6 /Assets/ssd/chara/zmb/Pictures/zmb4_main0_dmg_c04_bsm
 2e477a9dc6e86 /Assets/ssd/pack/location/afgh/pack_small/129/afgh_129_152
@@ -31649,6 +31779,7 @@
 2ec28cd693d1e /Assets/tpp/ui/ModelAsset/mb_map/Pictures/mb_map_mapmodeicon
 2ec2a99928c36 /Assets/ssd/pack/location/afgh/pack_small/140/afgh_140_155
 2ec2be4ed2bb /Assets/tpp/pack/location/mafr/pack_extraSmall/128/mafr_path_128_139
+2ec2fb7d18c29 /Assets/tpp/pack/mbdvc/mb_child_window_data_base_ck
 2ec322e9534b6 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pddl001/sourceimages/cm_mtbs_pddl001_va_bsm_alp
 2ec3499a7c252 /Assets/tpp/pack/location/afgh/pack_small/158/afgh_158_126
 2ec3523c50f59 /Assets/tpp/pack/location/afgh/pack_extraSmall/144/afgh_path_144_130
@@ -31778,6 +31909,7 @@
 2ee519a6d6243 /Assets/tpp/environ/object/middle_africa/leaf/mafr_leaf002/sourceimages/mafr_leaf002_nrm
 2ee519de49bc7 /Assets/tpp/common_source/mecha/lightcover/Pictures/cm_lcvr0_c00_bsm
 2ee59dea4507f /Assets/tpp/pack/location/afgh/pack_small/130/afgh_130_151
+2ee5bed57cf1a /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_108
 2ee65bf26274b /Assets/tpp/pack/location/afgh/pack_small/108/afgh_108_110
 2ee712df45eca /Assets/tpp/environ/stagelow/afgh/large/enemybase/sourceimages/s_afgh_enemyba_lod1_nrm
 2ee73b211acf5 /Assets/tpp/environ/object/afghanistan/barricade/afgh_brrc004/sourceimages/afgh_brrc004_ch_nrm
@@ -32321,6 +32453,7 @@
 2f7300ff3ec4f /Assets/ssd/environ/object/ssd_afgh/crystal/ssda_crys002/sourceimages/ssda_crys002_vb_bsm_alp
 2f7352b450cdc /Assets/tpp/environ/object/cyprus/cliff/cypr_clff010/sourceimages/cypr_clff010_un_nrm
 2f7364a13a29a /Assets/tpp/environ/object/mother_base/door/mtbs_door004/sourceimages/mtbs_door004_hnm
+2f73d41fde476 /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_104
 2f743fd893399 /Assets/mgo/pack/player/fova/com_c10
 2f747c957e3fa /Assets/tpp/ui/Subtitles/subp/EngVoice/GerText/h40020
 2f74a17c0ed17 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/156/afgh_slod0_156_118
@@ -32392,6 +32525,7 @@
 2f8562540aa99 /Assets/ssd/pack/player/fova/arm/arf10_main0_v00
 2f85f00fb3046 /Assets/mgo/pack/location/cuba/pack_small/107/cuba_107_108
 2f86589620716 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_sand002/sourceimages/cm_afgh_sand002_bsm_alp
+2f867bd695646 /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_108
 2f86de2317778 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_1_h_alp
 2f87a3352c74e /Assets/tpp/environ/object/afghanistan/building/afgh_buld003/sourceimages/afgh_buld003_t5_bsm
 2f87c59d22ae5 /Assets/tpp/ui/texture/Shop/ui_shop_dev_19181
@@ -32588,6 +32722,7 @@
 2fb7d5d6c1159 /Assets/tpp/ui/texture/StaffImage/ui_face_504_0
 2fb7d7e73bd9a /Assets/tpp/weapon/grl/Pictures/gl05_main0_def_c00_bsm
 2fb7dfe18d3d4 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_dtch001/sourceimages/cm_mtbs_dtch001_bsm
+2fb7f4bce936e /Assets/tpp/pack/ui/lang/lang_default_data_chn
 2fb802570b5a4 /Assets/ssd/ui/texture/Avatar_mgo/base/ui_avatar_f_preset_base_3
 2fb889675c620 /Assets/ssd/pack/player/avatar/deform/pldfrm_avf0_type1_v00
 2fb9fdbc525d1 /Assets/ssd/pack/environ/stagelow/afgh/small_lod1/140/afgh_slod1_140_132
@@ -32759,6 +32894,7 @@
 2fe50f041c5fc /Assets/tpp/ui/texture/EquipIcon/suit/ui_st_sna4_alp
 2fe572717cc9e /Assets/tpp/pack/location/mafr/pack_small/142/mafr_142_127
 2fe687450e575 /Assets/tpp/item/ibo/Pictures/ibo1_main0_def_c01_bsm
+2fe6a16eb6533 /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_107
 2fe763415b441 /Assets/tpp/item/msx/Pictures/msx0_main0_def_c00_bsm
 2fe77c4801fb8 /Assets/tpp/environ/object/mother_base/floor/mtbs_flor010/sourceimages/mtbs_flor010_vc_lbm
 2fe785322693c /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pllr007/sourceimages/cm_mtbs_pllr007_va_bsm_alp
@@ -33021,6 +33157,7 @@
 302815835604d /Assets/tpp/weapon/put/Pictures/pt01_main2_def_c00_bsm
 3028a9ae711b /Assets/ssd/pack/location/afgh/pack_extraSmall/151/afgh_path_151_155
 3028da0fcf28e /Assets/tpp/pack/location/afgh/pack_small/141/afgh_141_137
+3028f7a4dac96 /Assets/mgo/environ/object/mgo_mafr/tower/mgom_twer001/sourceimages/mgom_twer001_sn_hnm
 3029294ed026c /Assets/tpp/pack/location/mafr/pack_small/130/mafr_130_133
 3029485a94004 /Assets/tpp/chara/prs/Pictures/prs5_face0_def_srm
 30294f018129e /Assets/tpp/pack/location/mafr/pack_extraSmall/145/mafr_path_145_133
@@ -33842,6 +33979,7 @@
 30f5c97d6ee36 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_300_l_alp
 30f5f0e0b1e6 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/142/mafr_slod0_142_152
 30f6094f97d70 /Assets/tpp/common_source/environ/cyprus/cm_cypr_wall004/sourceimages/cm_cypr_wall004_srm
+30f6c494c24d1 /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_104
 30f6e5d833ce6 /Assets/tpp/pack/location/afgh/pack_small/157/afgh_157_117
 30f6ffe098c4c /Assets/tpp/ui/texture/map/map_mafr/height_divide/mafr_hgt_c_dv_03_05_clp_alp
 30f747339501 /Assets/mgo/pack/player/fova/rec_c13
@@ -34655,6 +34793,7 @@
 31c12380589f7 /Assets/tpp/mecha/nfp/Pictures/nfp0_main0_def_c01_bsm
 31c16839e8dd /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/106/afgh_slod0_106_120
 31c1da51516ff /Assets/tpp/pack/location/afgh/pack_extraSmall/141/afgh_path_141_127
+31c227e523703 /Assets/mgo/environ/object/mgo_afgh/chair/mgoa_char001/sourceimages/mgoa_char001_srm
 31c2299463d20 /Assets/ssd/script/lib/TppTerminal
 31c25be4e1c0 /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/130/mafr_slod0_130_112
 31c27bda57987 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wdbr002/sourceimages/cm_afgh_wdbr002_bsm
@@ -34663,6 +34802,7 @@
 31c33f95dcb2f /Assets/ssd/pack/location/mafr/pack_small/150/mafr_150_120
 31c36d0dd57c0 /Assets/ssd/pack/location/afgh/pack_small/148/afgh_148_140
 31c38408b33a3 /Assets/ssd/pack/location/afgh/pack_extraSmall/140/afgh_path_140_159
+31c38450227ec /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_106
 31c3bc0d94dd6 /Assets/tpp/mecha/nmt/Pictures/nmt0_main0_def_srm
 31c44d8219edd /Assets/tpp/pack/location/afgh/pack_small/125/afgh_125_129
 31c48ce69dec9 /Assets/ssd/level_asset/ui/parameter/SsdLoadingTipsParameters
@@ -34961,6 +35101,7 @@
 321071c2ec3c9 /Assets/mgo/ui/texture/EquipIcon/appeal/ui_appeal_4_alp
 3210e594b2f5c /Assets/tpp/environ/object/afghanistan/house/afgh_hous025/sourceimages/afgh_hous025_a3_srm
 321163f3ab63f /Assets/ssd/level_asset/defense_game/debug/d51510_attack_1
+3211d1f3368a /Assets/mgo/pack/location/afda/pack_small/101/afda_101_105
 3211e1aac1cab /Assets/mgo/weapon/onw/Pictures/mg02_owep0_cam_lbm
 3211f2eb46ce1 /Assets/sh/environ/object/shsb/map/shsb_mapp001/sourceimages/shsb_mapp001_gr006_trm
 32121ea8fc12a /Assets/tpp/chara/avm/Pictures/berd/avm_berd0_d1_gd0_bsm_alp
@@ -35097,6 +35238,7 @@
 322dd32fbab4d /Assets/ssd/pack/player/fova/head/hdm11_main0_v00
 322ed3d69f9ab /Assets/ssd/pack/location/afgh/pack_extraSmall/130/afgh_path_130_160
 322f3e76d8a68 /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/140/afgh_slod1_140_136
+322f48b4bc564 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_101
 322f7e6306c67 /Assets/tpp/pack/location/afgh/pack_small/119/afgh_119_118
 323111be1e44e /Assets/ssd/level_asset/defense_game/debug/d51500_attack_1
 323177cbfb280 /Assets/ssd/pack/location/mafr/pack_small/155/mafr_155_135
@@ -35263,6 +35405,7 @@
 3257371072975 /Assets/mgo/pack/player/fova/tec_m00
 32573b8dd7035 /Assets/tpp/pack/location/afgh/pack_small/128/afgh_128_105
 325749f04383b /Assets/tpp/ui/Subtitles/subp/JpnVoice/JpnText/child_soldier
+3257bb2e8e20f /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_102
 3257c6196aaab /Assets/tpp/chara/wss/Pictures/wss2_detl0_def_c02_lym
 325808aaa8be5 /Assets/tpp/pack/player/avatar/body/plfova_dla1_main0_skin0_c04
 325820a666cb0 /Assets/tpp/ui/texture/Resource/animal/icon/ui_anml_410_alp
@@ -35356,6 +35499,7 @@
 326e532ad95bf /Assets/tpp/pack/location/mafr/pack_small/138/mafr_138_108
 326e732156fb5 /Assets/tpp/pack/collectible/fova/receiver/hg00_main0_def
 326ea3386209c /Assets/tpp/environ/object/middle_africa/house/mafr_hous027/sourceimages/mafr_hous027_r1_bsm
+326edc11d6e54 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_106
 326f48a3067c2 /Assets/tpp/pack/location/mafr/pack_small/158/mafr_158_132
 3270515e33577 /Assets/sh/effect/vfx_pic/dust/fx_dstcom01_ks_alp_clp
 327056b4daa77 /Assets/tpp/environ/object/middle_africa/tin_wall/mafr_tnwl004/sourceimages/mafr_tnwl004_bsm_alp
@@ -35454,6 +35598,7 @@
 3286e3c2c8c5f /Assets/tpp/common_source/environ/mother_base/cm_mtbs_blcn002/sourceimages/cm_mtbs_blcn002_srm
 3287784c435c5 /Assets/ssd/chara/leg/Pictures/lgm19_main0_def_dtm
 3287dd2702cb6 /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_bk_srm
+3287ee3697dd6 /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_104
 3288f91449b40 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_clff002/sourceimages/cm_afgh_clff002_v7_bsm
 328906e814d2c /Assets/tpp/ui/ModelAsset/mb_map/Pictures/mb_map_effect_alp
 328922297c08 /Assets/tpp/common_source/chara/cm_head/Pictures/cm_hair_g0_d0_c000_srm
@@ -35484,6 +35629,7 @@
 328d5605c5907 /Assets/tpp/pack/location/afgh/pack_small/127/afgh_127_151
 328d5a040a7a5 /Assets/tpp/environ/object/afghanistan/grass/afgh_grss024/sourceimages/afgh_grss024_v1_bsm_alp
 328dbff6d02a /Assets/tpp/weapon/thr/Pictures/tr06_main0_def_nrm
+328e6deab541d /Assets/tpp/ui/texture/Chapter/terop_chapter_2_cht_alp_nmp
 328eb439a4e4c /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/112/afgh_slod0_112_108
 328f144f396d9 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_hndr001/sourceimages/cm_mtbs_hndr001_hnm
 328f3fbbf3ed /Assets/tpp/environ/stagelow/afgh/large/enemybase/sourceimages/s_afgh_enemyba_lod1_g8_nrm
@@ -35526,6 +35672,7 @@
 3299ec85e100f /Assets/tpp/common_source/environ/mother_base/cm_mtbs_deck001/sourceimages/cm_mtbs_deck001_pn_srm
 3299ed14a4e3f /Assets/ssd/chara/mbs/Pictures/mbs0_item1_def_bsm
 3299f78b2be17 /Assets/tpp/pack/ui/lang/lang_tpp_system_stm_ita
+329a09a416e2 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_107
 329a5feb844f3 /Assets/tpp/chara/dct/Pictures/dct1_shrt0_def_c00_bsm
 329a95d9e210 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall001/sourceimages/cm_mtbs_wall001_vd_c04_bsm
 329ac4445e848 /Assets/mgo/environ/object/mgo_mafr/pipe/mgom_pipe001/sourceimages/mgom_pipe001_pipe001_bsm
@@ -36272,6 +36419,7 @@
 334d00abde0af /Assets/tpp/pack/location/afgh/pack_small/157/afgh_157_156
 334d117769920 /Assets/tpp/pack/location/mafr/pack_small/153/mafr_153_145
 334d3b4736496 /Assets/ssd/pack/location/afgh/pack_small/117/afgh_117_150
+334d864a99d7 /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_105
 334db2f58db9 /Assets/tpp/common_source/environ/old_mother_base/cm_ombs_sgbd001/sourceimages/cm_ombs_sgbd001_bsm_alp
 334ea4fa26b9b /Assets/tpp/pack/location/afgh/pack_small/104/afgh_104_159
 334f0b2869ff3 /Assets/ssd/pack/environ/stagelow/mafr/small_lod1/136/mafr_slod1_136_148
@@ -36690,6 +36838,7 @@
 33b536708442 /Assets/mgo/ui/texture/Avatar_mgo/base/ui_avatar_f_preset_base_7
 33b550b5b9201 /Assets/ssd/pack/location/afgh/pack_extraSmall/147/afgh_path_147_151
 33b567ce6a67b /Assets/tpp/environ/object/cyprus/toilet/cypr_tlet001/sourceimages/cypr_tlet001_srm
+33b585407e2a5 /Assets/tpp/ui/texture/Chapter/terop_chapter_1_cht_alp_nmp
 33b5c0ae6478e /Assets/ssd/ui/texture/common/cmn_ui_flare_circle_alp
 33b5cd23863af /Assets/tpp/item/sht/Pictures/sht0_body0_srm
 33b5e55b8a566 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall012/sourceimages/cm_mtbs_wall012_c09_bsm
@@ -36764,6 +36913,7 @@
 33c77865cd911 /Assets/tpp/chara/kaz/Pictures/kaz0_body2_sub_nrm
 33c7a38b21bd5 /Assets/tpp/environ/object/middle_africa/building/mafr_buld012/sourceimages/mafr_buld012_ba_srm
 33c7ac80ca5c8 /Assets/tpp/chara/dlf/Pictures/cm_06_lym
+33c7b8162140e /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_103
 33c7c8eca2447 /Assets/ssd/pack/location/afgh/pack_small/152/afgh_152_162
 33c810b0bee02 /Assets/mgo/pack/player/fova/com_m006
 33c8b2cd4fca0 /Assets/tpp/common_source/ui/common_texture/cmn_ui_msk_msn_logo_clp
@@ -36873,6 +37023,7 @@
 33e63a19b8aca /Assets/ssd/pack/location/afgh/pack_extraSmall/135/afgh_path_135_140
 33e6aaadebf1d /Assets/tpp/weapon/hag/Pictures/hg06_barl1_def_c00_bsm
 33e6cfd0e3ac9 /Assets/tpp/environ/object/mother_base/chain/mtbs_chin001/sourceimages/mtbs_chin001_cb_hnm
+33e6f9383150 /Assets/mgo/common_source/environ/mgo_mafr/cm_mgom_wall001/sourceimages/cm_mgom_wall001_01_bsm
 33e6fe353722b /Assets/tpp/ui/texture/Shop/ui_shop_dev_19126
 33e719fb5d787 /Assets/mgo/ui/texture/medal/ui_medal_11140_alp
 33e74a2414eb9 /Assets/tpp/weapon/amo/Pictures/am00_main0_def_c00_bsm
@@ -38149,6 +38300,7 @@
 351b2a5880ae5 /Assets/tpp/pack/location/afgh/pack_small/130/afgh_130_128
 351b42710960f /Assets/tpp/ui/texture/EquipIcon/mecha/ui_dw_mgm1_rarm0_alp
 351b439361b50 /Assets/tpp/ui/texture/Resource/keyitem/image/ui_kit_poster_3503
+351b8a6eb41eb /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_108
 351becf4c17a8 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/148/afgh_slod0_148_108
 351c58386ee7e /Assets/tpp/pack/location/mafr/pack_small/156/mafr_156_132
 351c6900f2a4a /Assets/tpp/environ/object/middle_africa/fluorescent/mafr_flrs001/sourceimages/mafr_flrs001_nrm
@@ -38567,6 +38719,7 @@
 3582841e0c937 /Assets/tpp/environ/object/middle_africa/mud/mafr_mudd003/sourceimages/mafr_mudd003_g2_srm
 3582b03bf2272 /Assets/tpp/chara/sna/Pictures/sna9_cnt0_def_bsm
 3582c1ee6c965 /Assets/tpp/chara/vol/Pictures/vol0_coat0_def_bsm_alp
+3582c8e31f235 /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_106
 358304ab0cd7c /Assets/tpp/ui/texture/StaffImage/ui_face_504_1
 358309791c238 /Assets/tpp/environ/object/afghanistan/rock/afgh_rock009/sourceimages/afgh_rock009_a2_bsm
 35833ae240630 /Assets/ssd/pack/location/afgh/pack_extraSmall/137/afgh_path_137_148
@@ -38604,6 +38757,7 @@
 358a0fcf00623 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pole001/sourceimages/cm_mtbs_pole001_va_bsm
 358a1ba5d8a8f /Assets/tpp/ui/Subtitles/subp/EngVoice/JpnText/s10195
 358a6f4ab18de /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_1_4_l
+358ac40fc9091 /Assets/mgo/environ/object/mgo_afgh/chair/mgoa_char001/sourceimages/mgoa_char001_bsm
 358b033c33167 /Assets/mgo/sound/asset/sfx_000_common
 358b090bcb37f /Assets/tpp/chara/sna/Pictures/sna8_main0_def_c06_bsm
 358ba0c3d54e7 /Assets/tpp/environ/object/afghanistan/tin_wall/afgh_tnwl001/sourceimages/afgh_tnwl001_srm
@@ -38780,6 +38934,7 @@
 35b4db3dad1f2 /Assets/tpp/ui/texture/map/map_mafr/photo_divide/mafr_pht_dv_01_06_clp_alp
 35b57a20e7977 /Assets/mgo/ui/texture/EquipIcon/skill/Skill_CQC_StealthPlus_3_alp
 35b596fd40925 /Assets/tpp/pack/location/mafr/pack_small/134/mafr_134_104
+35b598ebda97d /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_105
 35b59979403e4 /Assets/tpp/environ/object/middle_africa/room/mafr_room001/sourceimages/mafr_room001_br_srm
 35b5c8149e37c /Assets/tpp/pack/location/afgh/pack_extraSmall/122/afgh_path_122_131
 35b61c034f8d8 /Assets/tpp/ui/texture/map/map_mafr/height_divide/mafr_hgt_dv_03_03_clp_alp
@@ -38964,6 +39119,7 @@
 35e754a757bbf /Assets/tpp/ui/texture/StaffImage/ui_face_045_0
 35e7dcbc5feb8 /Assets/ssd/level_asset/defense_game/debug/d50030_attack_4
 35e7e5cbbd51b /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall008/sourceimages/cm_mtbs_wall008_c12_bsm_alp
+35e81f51e4146 /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_107
 35e863a0ee5b4 /Assets/tpp/ui/texture/StaffImage/ui_face_121_0
 35e8831609daf /Assets/tpp/chara/svs/Pictures/svs0_eqwp2_sub_nrm
 35e88966fd8b4 /Assets/tpp/chara/sna/Pictures/sna8_main0_def_c10_bsm
@@ -39591,6 +39747,7 @@
 36836f3d81db8 /Assets/mgo/chara/cmn_suit/Pictures/cmn1_chst1_def_c15_bsm
 3683ad49cfafa /Assets/tpp/pack/player/fova/plfova_dds6_main0_ply_v11
 368438a0c13dd /Assets/tpp/ui/Subtitles/subp/EngVoice/GerText/s10150
+368464459e16f /Assets/mgo/environ/object/mgo_afgh/dam/mgoa_dams001/sourceimages/mgoa_dams001_dirt004_bsm_alp
 3684ee5db4830 /Assets/tpp/chara/dla/Pictures/dla1_body0_def_nrm
 36860b312a2f0 /Assets/tpp/sound/external/tape/tp_c_00000_16
 368641f98c926 /Assets/tpp/ui/texture/Photo/tpp/demo/mission_demo_s10110_09
@@ -39900,6 +40057,7 @@
 36d251db4ea23 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/158/mafr_slod0_158_100
 36d2b6075f241 /Assets/tpp/chara/nrs/Pictures/nrs2_face0_def_nrm
 36d308a94e84b /Assets/tpp/pack/location/afgh/pack_small/130/afgh_130_140
+36d351f84d74f /Assets/mgo/pack/location/afda/pack_small/108/afda_108_102
 36d374a5fa5af /Assets/tpp/pack/location/afgh/pack_small/112/afgh_112_138
 36d374bde0926 /Assets/tpp/pack/collectible/chimera/receiver/ms02_main0_def_v00
 36d377dbf9250 /Assets/tpp/environ/object/afghanistan/basket/afgh_bskt001/sourceimages/afgh_bskt001_nrm
@@ -40089,6 +40247,7 @@
 3701a8a78d3e0 /Assets/tpp/common_source/fmtr/terrain/middle_africa/cm_mafr_tr_rock001/sourceimages/cm_mafr_tr_rock001_bsm
 3701b263fb3a3 /Assets/tpp/environ/object/cyprus/tunnel/cypr_tnnl001/sourceimages/cypr_tnnl001_vc_nrm
 3701d5646afec /Assets/tpp/pack/location/mafr/pack_small/101/mafr_101_146
+3701f05ad7483 /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_105
 3702935e69255 /Assets/tpp/chara/hrs/Pictures/hrs4_eqip0_def_nrm
 370297c862190 /Assets/tpp/pack/ui/subtitles/EngVoice/SpaText/f30010_subtitles
 37038014cacd /Assets/tpp/chara/dds/Pictures/dds5_eqhn0_def_srm
@@ -40152,6 +40311,7 @@
 37122b13a6168 /Assets/tpp/pack/location/mafr/pack_small/161/mafr_161_108
 3712c00b10a0d /Assets/mgo/ui/ModelAsset/hud_ruleset/Pictures/hud_teambase_alp_clp
 3712d34f2e3d2 /Assets/tpp/pack/ui/lang/lang_tpp_tips_info_ger
+3712ecc51dbe2 /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_101
 371316521b335 /Assets/tpp/environ/object/afghanistan/house/afgh_hous022/sourceimages/afgh_hous022_cl_srm
 371372d2cd353 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/162/mafr_slod0_162_120
 3713adfa22eee /Assets/tpp/common_source/fmtr/decal/mother_base/cm_mtbs_dc_sign001/sourceimages/cm_mtbs_dc_sign001_v1_bsm_alp
@@ -40486,6 +40646,7 @@
 3768f1b73e206 /Assets/tpp/pack/location/mafr/pack_small/151/mafr_151_115
 3768f364abcc8 /Assets/ssd/pack/location/ssav/pack_small/140/ssav_140_131
 376943f36676e /Assets/tpp/environ/object/guantanamo/steel_tower/gntn_sttw002/sourceimages/gntn_sttw002_fr_nrm
+37694e3a7e94f /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_107
 376990d674e94 /Assets/tpp/pack/location/afgh/pack_small/122/afgh_122_145
 376993fc8f05c /Assets/tpp/pack/location/afgh/pack_small/147/afgh_147_119
 376a0a06c2941 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_11_h_alp
@@ -40564,6 +40725,7 @@
 377d587715024 /Assets/ssd/pack/location/afgh/pack_small/120/afgh_120_136
 377d5a8de5d62 /Assets/tpp/pack/location/mafr/pack_small/159/mafr_159_123
 377df0ccdd346 /Assets/tpp/pack/mission2/quest/extra/quest_q52030
+377e4efaae384 /Assets/mgo/pack/location/afda/pack_dynamic/freeplay/dynamic_fp_afda
 377e5ba305ff1 /Assets/tpp/chara/avm/Pictures/ebrw/avm_ebrw0_i0_wh0_bsm_alp
 377e82bf82fb1 /Assets/tpp/environ/object/middle_africa/truck/mafr_trck001/sourceimages/mafr_trck001_ca_sbm
 377eb0a338cd2 /Assets/tpp/pack/environ/stagelow/mafr/small_lod1/100/mafr_slod1_100_136
@@ -40641,6 +40803,7 @@
 378fa805d2f8a /Assets/ssd/chara/leg/Pictures/lgm10_main0_def_bsm
 378fc05cc2a51 /Assets/tpp/pack/location/afgh/pack_extraSmall/142/afgh_path_142_148
 37902318099f4 /Assets/tpp/pack/location/mafr/pack_small/142/mafr_142_130
+37907309a45df /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_104
 37909130f31a6 /Assets/tpp/environ/object/afghanistan/ground/afgh_grnd003/sourceimages/afgh_grnd003_bsm
 3790a6e552dda /Assets/tpp/pack/collectible/decoy/decoy_fob
 3790cb9d042a4 /Assets/tpp/pack/location/mafr/pack_small/116/mafr_116_127
@@ -40851,6 +41014,7 @@
 37c027811348 /Assets/tpp/pack/location/afgh/pack_small/110/afgh_110_101
 37c0726ea498a /Assets/mgo/ui/ModelAsset/id_customize_new/Pictures/id_Icons_alp
 37c13b511efc5 /Assets/tpp/ui/texture/StaffImage/ui_face_117_0
+37c19b419473 /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_108
 37c1cd01a0cac /Assets/tpp/pack/player/motion/equip/magazine/pl_mgzn_ar00_2drum
 37c22907d6371 /Assets/tpp/sound/external/tape/tp_bgm_11_06
 37c25aa22e63c /Assets/tpp/weapon/stk/Pictures/sk01_main5_def_c00_bsm
@@ -40899,6 +41063,7 @@
 37ccf31d8729c /Assets/tpp/environ/object/cyprus/med_equip/cypr_mdeq006/sourceimages/cypr_mdeq006_bt_srm
 37cda899bbffb /Assets/mgo/pack/player/fova/com_m008
 37ce40c7d0399 /Assets/tpp/pack/location/mafr/pack_small/116/mafr_116_161
+37ce8f9dda876 /Assets/mgo/pack/location/afc1/pack_dynamic/freeplay/dynamic_fp_afc1
 37ceb76e14cfc /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall015/sourceimages/cm_mtbs_wall015_c07_bsm
 37ced772006b4 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_hndr002/sourceimages/cm_mtbs_hndr002_va_c03_bsm
 37cf12ef1c052 /Assets/tpp/environ/object/mother_base/stairs/mtbs_star001/sourceimages/mtbs_star001_hnm
@@ -41577,6 +41742,7 @@
 38778f5635c71 /Assets/tpp/ui/texture/map/map_afgh/photo_divide/afgh_pht_dv_03_02_clp_alp
 3877c67c38b62 /Assets/ssd/chara/leg/Pictures/lgm15_main0_def_nrm
 3877d5314e3ed /Assets/ssd/pack/location/afgh/pack_small/119/afgh_119_157
+3877dfb39fe9f /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_102
 3878084cf4358 /Assets/tpp/pack/location/mafr/pack_extraSmall/151/mafr_path_151_150
 38781099e92a3 /Assets/ssd/pack/location/mafr/pack_extraSmall/140/mafr_path_140_132
 38782a38c67aa /Assets/tpp/chara/sna/Pictures/sna0_main1_def_c20_bsm
@@ -41845,6 +42011,8 @@
 38b86005c0812 /Assets/tpp/pack/location/afgh/pack_small/154/afgh_154_154
 38b8d09ec0412 /Assets/tpp/environ/object/middle_africa/machine/mafr_mchn010/sourceimages/mafr_mchn010_nrm
 38b8e0d0705f5 /Assets/tpp/ui/texture/Photo/tpp/demo/mission_demo_s10086_03
+38b928b0af919 /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_106
+38b952bc968c9 /Assets/mgo/pack/location/afda/pack_small/102/afda_102_105
 38b97269a627b /Assets/tpp/common_source/environ/middle_africa/cm_mafr_grnd004/sourceimages/cm_mafr_grnd004_srm
 38ba23a507ee2 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/110/mafr_slod0_110_140
 38bb1c327aa86 /Assets/ssd/pack/location/ssav/pack_extraSmall/142/ssav_path_142_135
@@ -41905,6 +42073,7 @@
 38cb26450becb /Assets/tpp/environ/object/afghanistan/drum/afgh_drum002/sourceimages/afgh_drum002_hnm
 38cb5de7aa526 /Assets/tpp/environ/object/afghanistan/tree/afgh_tree010/sourceimages/afgh_tree010_v4_bsm_alp
 38cb6c41d8718 /Assets/tpp/pack/ui/subtitles/JpnVoice/JpnText/s10070_subtitles
+38cb8e209aa3e /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_107
 38cbd86b1673c /Assets/tpp/pack/location/mafr/pack_small/146/mafr_146_103
 38cbee2bb7f89 /Assets/tpp/environ/object/middle_africa/house/mafr_hous007/sourceimages/mafr_hous007_wd_srm
 38cc1c7f79a0e /Assets/ssd/pack/environ/stagelow/afgh/small_lod0/120/afgh_slod0_120_140
@@ -42478,6 +42647,7 @@
 395b732292cc1 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_mchn002/sourceimages/cm_mtbs_mchn002_srm
 395b82902ba49 /Assets/tpp/pack/player/fova/plfova_sna8_main0_c27
 395bac873e7c /Assets/ssd/pack/location/afgh/pack_small/122/afgh_122_138
+395c37fe4ec4b /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_104
 395c417d9e690 /Assets/ssd/pack/player/avatar/deform/pldfrm_avf0_type6_v00
 395c80226a8fa /Assets/tpp/pack/location/afgh/pack_small/132/afgh_132_138
 395ca1fa0a38d /Assets/tpp/pack/location/afgh/pack_small/135/afgh_135_101
@@ -42584,6 +42754,7 @@
 3973a2c23c0eb /Assets/tpp/chara/cdt/Pictures/cdt0_eqhd0_def_nrm
 3973e2651e687 /Assets/tpp/pack/player/fova/plfova_dds5_main0_ply_v50
 397420859d277 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_irpl001/sourceimages/cm_afgh_irpl001_nrm
+397437ef58ad6 /Assets/mgo/environ/object/mgo_mafr/watchtower/mgom_wtct002/sourceimages/mgom_wtct002_bsm
 397443c64fd86 /Assets/sh/chara/plr/Pictures/plr0_eyes0_def_bsm
 39744ab350e8e /Assets/tpp/pack/location/mafr/pack_small/150/mafr_150_145
 39745e32a13b2 /Assets/tpp/effect/vfx_pic/dust/fx_dstgls02_mk_alp_clp
@@ -42947,6 +43118,7 @@
 39ce0887ce9bd /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/130/afgh_slod0_130_132
 39ce8da80ba7f /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/126/afgh_slod0_126_158
 39ce98fa51154 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_2_1_d
+39cec6683ae0d /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_105
 39cee78a5e517 /Assets/tpp/ui/ModelAsset/sys_ranking/Pictures/sys_rank_deco_a
 39cf191b8692f /Assets/tpp/common_source/environ/afghanistan/cm_afgh_rbbl001/sourceimages/cm_afgh_rbbl001_v2_bsm
 39cf2e4f3bfb5 /Assets/tpp/common_source/environ/middle_africa/cm_mafr_mdeq001/sourceimages/cm_mafr_mdeq001_ra_bsm
@@ -43121,6 +43293,7 @@
 39f4ac2f8ac0b /Assets/tpp/pack/mission2/quest/extra/quest_q52115
 39f4f90c43b00 /Assets/tpp/chara/wmu/Pictures/wmu0_face0_def_bsm
 39f58011ac694 /Assets/tpp/pack/location/mafr/pack_small/148/mafr_148_143
+39f5c8a5a91e7 /Assets/tpp/pack/ui/lang/lang_tpp_parts_kor
 39f5d097ef0d /Assets/tpp/pack/location/mafr/pack_small/108/mafr_108_142
 39f620e18dac1 /Assets/tpp/environ/object/cyprus/root_plant/cypr_ropl001/sourceimages/cypr_ropl001_nrm
 39f62c2d5d7e2 /Assets/ssd/common_source/fmtr/terrain_decal/ssd_mafr/cm_ssdm_td_mudd003/sourceimages/cm_ssdm_td_mudd003_v1_bsm_alp
@@ -43439,6 +43612,7 @@
 3a44753aac0e4 /Assets/tpp/pack/mission2/story/s10110/s10110_order_box
 3a44fbe5fc6d1 /Assets/tpp/pack/location/mafr/pack_small/145/mafr_145_115
 3a4571eaffb44 /Assets/tpp/chara/dlf/Pictures/cm_38_lym
+3a4587a251805 /Assets/mgo/pack/location/afda/pack_small/102/afda_102_104
 3a45c62b39abf /Assets/tpp/environ/object/old_mother_base/deflector/ombs_dflc001/sourceimages/ombs_dflc001_fl_srm
 3a463e2141fe2 /Assets/tpp/chara/avm/Pictures/hair/avf_hair0_b0_br0_bsm_alp
 3a4651cd2f7b4 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_7015_l_alp
@@ -43785,6 +43959,7 @@
 3a9796f89972 /Assets/tpp/environ/object/mother_base/sprinkler/mtbs_sprk001/sourceimages/mtbs_sprk001_pr_hnm
 3a97d2107dac1 /Assets/tpp/environ/object/guantanamo/tent/gntn_tent001/sourceimages/gntn_tent001_tb_bsm_alp
 3a97ed0b3586b /Assets/ssd/pack/location/mafr/pack_extraSmall/143/mafr_path_143_128
+3a9801d1f10fb /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_104
 3a981726b18bb /Assets/tpp/chara/avm/Pictures/ebrw/avm_ebrw0_i0_br0_bsm_alp
 3a9846451c90e /Assets/tpp/common_source/environ/mother_base/cm_mtbs_cabl007/sourceimages/cm_mtbs_cabl007_vb_srm
 3a98bf159346a /Assets/ssd/chara/npc/Pictures/npc18_mark1_def_bsm
@@ -43967,6 +44142,7 @@
 3ac4bc7c04145 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_6_l_alp
 3ac4d116766cc /Assets/sh/environ/object/shsb/house/shsb_hous001/sourceimages/shsb_hous001_w1_sbm
 3ac4d7473cf69 /Assets/tpp/common_source/environ/cyprus/cm_cypr_crsc001/sourceimages/cm_cypr_crsc001_cncr002_bsm
+3ac509101b35a /Assets/mgo/pack/location/afda/pack_small/102/afda_102_108
 3ac551c315c2b /Assets/tpp/item/cbx/Pictures/cbx0_main0_def_nrm
 3ac5778cc2ea7 /Assets/ssd/chara/zmb/Pictures/zmb7_main0_def_sbm
 3ac588624fa7d /Assets/ssd/chara/leg/Pictures/lgm23_main1_def_srm
@@ -44235,6 +44411,7 @@
 3b05c9df552c9 /Assets/tpp/mecha/uth/Pictures/uth0_ammo0_def_nrm
 3b05d59ab64f4 /Assets/tpp/common_source/fmtr/terrain_decal/afghanistan/cm_afgh_td_grvl006/sourceimages/cm_afgh_td_grvl006_nrm
 3b063db932d6e /Assets/tpp/pack/location/afgh/pack_small/129/afgh_129_140
+3b0646eda3f75 /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_107
 3b0693f1ee89f /Assets/ssd/pack/location/mafr/pack_extraSmall/145/mafr_path_145_133
 3b069ee2ea3eb /Assets/tpp/chara/kaz/Pictures/kaz1_face2_def_bsm_alp
 3b06b7269abf0 /Assets/tpp/environ/object/guantanamo/watchtower/gntn_wtct003/sourceimages/gntn_wtct003_hu_nrm
@@ -44330,6 +44507,7 @@
 3b1f5a96122ea /Assets/ssd/pack/ui/subtitles/EngVoice/EngText/k40025_subtitles
 3b1f9a49611a /Assets/tpp/mecha/nfp/Pictures/nfp0_main0_def_nrm
 3b204a9ffd7a /Assets/tpp/environ/object/afghanistan/rock/afgh_rock011/sourceimages/afgh_rock011_lbm
+3b20c8ede2a3c /Assets/tpp/pack/ui/lang/lang_tpp_parts_chn
 3b20ebb0913cc /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_1400_l_alp
 3b20fe6e9ca9d /Assets/tpp/common_source/chara/cm_head/Pictures/cm_m0_w0_e0_c000_nrm
 3b2122f3277c9 /Assets/tpp/pack/location/afgh/pack_extraSmall/135/afgh_path_135_127
@@ -44464,6 +44642,7 @@
 3b44ae51481cd /Assets/ssd/pack/location/afgh/pack_extraSmall/145/afgh_path_145_142
 3b44b0a786971 /Assets/tpp/mecha/bik/Pictures/bik0_main0_def_c00_bsm
 3b44dec3eeeca /Assets/tpp/chara/sna/Pictures/sna1_face1_def_srm
+3b45535f588e3 /Assets/mgo/pack/location/afc1/pack_small/108/afc1_108_102
 3b458b85843ba /Assets/tpp/pack/location/afgh/pack_small/142/afgh_142_117
 3b458f15f28c1 /Assets/ssd/pack/mission/flag/k40220/k40220
 3b462153bad0e /Assets/ssd/pack/npc/gameobject/npc_gameobject_ber2
@@ -44658,6 +44837,7 @@
 3b71abcef8929 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pipe003/sourceimages/cm_mtbs_pipe003_c10_bsm_alp
 3b720f1756518 /Assets/tpp/ui/texture/Emblem/base/ui_emb_base_02_h_alp
 3b7219a299ce5 /Assets/tpp/ui/texture/WeaponPartsIcon/stock/ui_wpp_sk01_main4_def_alp
+3b721d0a8f60b /Assets/mgo/effect/vfx_pic/chara/fx_chrbrdanm03_su_alp_clp
 3b724f433d54d /Assets/tpp/ui/texture/EquipIcon/mecha/ui_eqp_vhcl_wav00_alp
 3b7264da5f969 /Assets/tpp/pack/location/mafr/pack_small/111/mafr_111_138
 3b731fb6eec3d /Assets/tpp/common_source/chara/cm_head/Pictures/cm_m0_b2_b0_c003_bsm
@@ -44942,6 +45122,7 @@
 3bb4445a5543b /Assets/ssd/chara/head/Pictures/hdm10_main0_def_bsm
 3bb47e83a72b0 /Assets/tpp/environ/object/middle_africa/candle/mafr_cndl001/sourceimages/mafr_cndl001_wx_srm
 3bb4d6b98b445 /Assets/tpp/pack/location/afgh/pack_small/103/afgh_103_151
+3bb553f38b522 /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_104
 3bb5d1bb1896 /Assets/mgo/pack/player/fova/tec_m03
 3bb630f69eaae /Assets/ssd/pack/mission/quest/afgh/field/field_q74010
 3bb63d5fc9a4a /Assets/tpp/environ/object/old_mother_base/deflector/ombs_dflc001/sourceimages/ombs_dflc001_pl_nrm
@@ -45454,6 +45635,7 @@
 3c318d0992d6e /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/100/afgh_slod0_100_124
 3c319dbf39d78 /Assets/tpp/environ/object/cyprus/mirror/cypr_mror002/sourceimages/cypr_mror002_fr_bsm
 3c31d41e9dc6c /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/136/afgh_slod0_136_134
+3c31f69271a3b /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_101
 3c3212634e0b3 /Assets/tpp/ui/texture/StaffImage/ui_face_390_1
 3c326f3639acd /Assets/tpp/chara/hyu/Pictures/hyu0_skin0_def_nrm
 3c3287d5f3322 /Assets/tpp/chara/dds/Pictures/dds6_hand0_def_c01_bsm
@@ -45501,6 +45683,7 @@
 3c3c4ee0b63bf /Assets/ssd/pack/mission/coop/c20310/c20310
 3c3cdb9ba22f9 /Assets/tpp/environ/object/mother_base/antenna/mtbs_antn002/sourceimages/mtbs_antn002_srm
 3c3ce9ee19ebe /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/126/mafr_slod0_126_102
+3c3d9346efaf8 /Assets/tpp/pack/ui/lang/lang_tpp_challenge_task_chn
 3c3e70e530acb /Assets/tpp/environ/object/mother_base/crane/mtbs_cran005/sourceimages/mtbs_cran005_vd_bsm_alp
 3c3e9bbcbce75 /Assets/tpp/pack/location/mafr/pack_small/128/mafr_128_125
 3c3f36b1b5706 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pdey001/sourceimages/cm_mtbs_pdey001_hnm
@@ -45531,6 +45714,7 @@
 3c4451fc5539f /Assets/tpp/sound/external/tape/tp_m_10280_15
 3c445a21e30 /Assets/mgo/pack/player/fova/tec_c12
 3c447ea3fa8e0 /Assets/tpp/environ/object/cyprus/tree/cypr_tree013/sourceimages/cypr_tree013_le_bsm_alp
+3c44bdcf7b7e0 /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_102
 3c44d28f36e9b /Assets/tpp/environ/object/afghanistan/signboard/afgh_sgbd002/sourceimages/afgh_sgbd002_vb_srm
 3c457b0deb6f3 /Assets/ssd/pack/location/mafr/pack_extraSmall/130/mafr_path_130_124
 3c45abf6e522e /Assets/mgo/pack/player/fova/res_c01
@@ -45775,6 +45959,7 @@
 3c8638cc869e1 /Assets/tpp/environ/object/guantanamo/stepladder/gntn_stpl001/sourceimages/gntn_stpl001_ma_bsm
 3c864ac67a332 /Assets/tpp/pack/location/afgh/pack_extraSmall/142/afgh_path_142_152
 3c871641df2e6 /Assets/tpp/weapon/hag/Pictures/hg01_main4_def_mtm
+3c87399b5608f /Assets/mgo/pack/location/afda/pack_small/101/afda_101_102
 3c873e384df5d /Assets/ssd/chara/leg/Pictures/lgm24_main0_def_srm
 3c87758515314 /Assets/tpp/chara/qui/Pictures/qui5_skin0_def_bsm
 3c87cb99ade1a /Assets/tpp/environ/object/middle_africa/tree/mafr_tree038/sourceimages/mafr_tree038_ds_bsm_alp
@@ -45801,6 +45986,7 @@
 3c8d03f897940 /Assets/sh/effect/gr_pic/gr_cub02_ks_cbm_nmp
 3c8dbadda02a3 /Assets/tpp/ui/texture/StaffImage/ui_face_185_1
 3c8dc75dd9722 /Assets/tpp/pack/mission2/quest/mafr/lab/lab_q39011
+3c8e0b170bb3a /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_105
 3c8e6f1fccbaa /Assets/mgo/pack/player/fova/com_t32_c00
 3c8e89a8d5121 /Assets/tpp/environ/object/middle_africa/tree/mafr_tree031/sourceimages/mafr_tree031_v8_trm
 3c8ed6a6a7893 /Assets/mgo/environ/object/mgo_mafr/house/mgom_hous002/sourceimages/mgom_hous002_br_bsm_alp
@@ -45982,6 +46168,7 @@
 3cbe89cd78968 /Assets/tpp/pack/location/afgh/pack_small/107/afgh_107_128
 3cbeaef60c4c0 /Assets/tpp/pack/location/mafr/pack_small/110/mafr_110_112
 3cbf02f831b14 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/126/afgh_slod0_126_150
+3cbf0d9ba9cfc /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_103
 3cbfb19b03a19 /Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_hg10_00_30_alp
 3cbfd5d1efae1 /Assets/tpp/environ/object/middle_africa/mud/mafr_mudd003/sourceimages/mafr_mudd003_r1_bsm
 3cbff1e007e21 /Assets/mgo/ui/ModelAsset/idroid/Pictures/idroid_bg_weapon_3
@@ -46259,6 +46446,7 @@
 3cfcf1985eba0 /Assets/ssd/pack/location/mafr/pack_extraSmall/152/mafr_path_152_116
 3cfcf22dba7b8 /Assets/tpp/environ/object/middle_africa/grass/mafr_grss025/sourceimages/mafr_grss025_bsm_alp
 3cfd2e2acdaa0 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins001/sourceimages/afgh_rins001_16_bsm
+3cfd5930e1edd /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_102
 3cfd8639e2c7d /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_300_h_alp
 3cfdefd203fea /Assets/tpp/item/cig/Pictures/cig0_fire0_def_srm
 3cfdf79ec5c49 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/124/afgh_slod0_124_154
@@ -46438,6 +46626,7 @@
 3d275f7be9daf /Assets/tpp/ui/Subtitles/subp/JpnVoice/EngText/s10171
 3d27bb1b1e578 /Assets/mgo/chara/avm/Pictures/face/avf0_type0_v05_c02_bsm
 3d27bf5100ced /Assets/ssd/pack/location/afgh/pack_extraSmall/122/afgh_path_122_148
+3d27f7cf0b5db /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_101
 3d2833796049a /Assets/tpp/pack/location/afgh/pack_small/154/afgh_154_144
 3d28ed5d221d5 /Assets/tpp/ui/Subtitles/subp/JpnVoice/EngText/s10091
 3d29155142a19 /Assets/mgo/pack/location/mba2/pack_small/104/mba2_104_101
@@ -46869,6 +47058,7 @@
 3d8f93d4fac4a /Assets/ssd/chara/gnt/Pictures/gnt0_berd0_trm
 3d903b1f2af4e /Assets/ssd/pack/location/mafr/pack_small/125/mafr_125_129
 3d90560b1a397 /Assets/tpp/ui/texture/StaffImage/ui_face_183_2
+3d90a3b0604bf /Assets/mgo/pack/ui/lang/lang_default_data_chn
 3d90ab76ba5e9 /Assets/tpp/environ/object/mother_base/antenna/mtbs_antn002/sourceimages/mtbs_antn002_c11_bsm
 3d90bb24efe23 /Assets/sh/environ/object/shsb/label/shsb_labl001/sourceimages/shsb_labl001_srm
 3d90cfa479bb9 /Assets/mgo/pack/location/mba0/pack_ruleset/ruleset_deathmatch_mba0
@@ -46957,6 +47147,7 @@
 3da50e79993ae /Assets/tpp/pack/ui/subtitles/JpnVoice/EngText/s10195_subtitles
 3da53339c150a /Assets/tpp/pack/location/mafr/pack_small/127/mafr_127_110
 3da5cb86a01bd /Assets/tpp/sound/asset/p31_020025_003
+3da64e2455a54 /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_107
 3da65f5749bf2 /Assets/ssd/pack/location/mafr/pack_extraSmall/141/mafr_path_141_115
 3da66f4b11251 /Assets/tpp/pack/location/mafr/pack_small/160/mafr_160_110
 3da6caad7151d /Assets/ssd/pack/environ/stagelow/afgh/small_lod1/128/afgh_slod1_128_148
@@ -47264,6 +47455,7 @@
 3e01cc93650ad /Assets/ssd/ui/texture/Avatar_mgo/base/ui_avatar_f_preset_base_2
 3e01dc4bf92dc /Assets/ssd/pack/location/spfc/pack_extraSmall/138/spfc_path_138_144
 3e026db6e3648 /Assets/tpp/pack/fova/mecha/all/mfv_scol_c20
+3e0324987c1bd /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_106
 3e03563b1f82f /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/126/mafr_slod0_126_150
 3e03a48910fd2 /Assets/tpp/pack/location/afgh/pack_small/139/afgh_139_148
 3e047d05098fe /Assets/sh/environ/object/shsb/map/shsb_mapp001/sourceimages/shsb_mapp001_ca_nrm
@@ -47432,6 +47624,7 @@
 3e2a97a2150d0 /Assets/ssd/chara/body/Pictures/bdf7_main0_def_bsm
 3e2aef44cae94 /Assets/ssd/pack/lang/lang_ssd_default_por
 3e2b02df3a64c /Assets/tpp/item/pas/Pictures/pas0_innr0_def_nrm
+3e2b30780cf4 /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_101
 3e2b4b5bb4482 /Assets/ssd/pack/location/afgh/pack_small/152/afgh_152_141
 3e2bad4395e /Assets/tpp/pack/location/mafr/pack_extraSmall/144/mafr_path_144_149
 3e2c1449b5ec3 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/150/mafr_slod0_150_122
@@ -48071,6 +48264,7 @@
 3ec45c53b85e1 /Assets/tpp/environ/object/old_mother_base/foundation/ombs_fndt001/sourceimages/ombs_fndt001_fb_srm
 3ec46c851727e /Assets/ssd/pack/location/mafr/pack_extraSmall/150/mafr_path_150_125
 3ec4bf9a820c3 /Assets/tpp/pack/location/afgh/pack_extraSmall/122/afgh_path_122_112
+3ec4cc7b266b8 /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_108
 3ec59df2bd0eb /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/108/afgh_slod0_108_162
 3ec5a0a76333a /Assets/ssd/pack/player/fova/leg/lgm17_main0_v00
 3ec5a20d48337 /Assets/tpp/common_source/fmtr/decal/middle_africa/cm_mafr_dc_pstr002/sourceimages/cm_mafr_dc_pstr002_bsm_alp
@@ -48459,6 +48653,7 @@
 3f25294d5bcd3 /Assets/tpp/pack/location/afgh/pack_small/112/afgh_112_118
 3f254c27d7e77 /Assets/tpp/ui/Subtitles/subp/EngVoice/EngText/s10156
 3f258f6ccbcdc /Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_sg01_04_20_alp
+3f261af08e812 /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_106
 3f26424f98f8 /Assets/ssd/pack/location/afgh/pack_extraSmall/142/afgh_path_142_154
 3f266d9c7c3db /Assets/tpp/pack/location/mafr/pack_small/110/mafr_110_157
 3f26c1f53fc7e /Assets/tpp/environ/object/mother_base/tent/mtbs_tent002/sourceimages/mtbs_tent002_cl_bsm
@@ -49126,6 +49321,7 @@
 3fcb9a1f7a5c1 /Assets/tpp/environ/superlow/mtbs/unique/uq0020/sourceimages/spl_mtbs_uq0020_hl_c02_bsm
 3fcbf3dbf09ab /Assets/ssd/pack/mission/flag/k40250/k40250
 3fccb4a2b6cf7 /Assets/tpp/pack/location/afgh/pack_small/123/afgh_123_160
+3fccc6f69aa4f /Assets/mgo/pack/location/afc1/pack_small/102/afc1_102_108
 3fccd8db01c5a /Assets/mgo/pack/location/afn0/pack_small/108/afn0_108_107
 3fcd0828891c3 /Assets/tpp/weapon/smg/Pictures/sm01_main0_def_nrm
 3fcd202791828 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_crnr003/sourceimages/cm_gntn_crnr003_srm
@@ -49215,6 +49411,7 @@
 3fe1056cbb3e1 /Assets/tpp/pack/location/afgh/pack_extraSmall/141/afgh_path_141_139
 3fe1137f814b1 /Assets/tpp/environ/object/afghanistan/block/afgh_blck001/sourceimages/afgh_blck001_nrm
 3fe12f0a2866f /Assets/tpp/weapon/sup/Pictures/su04_main0_def_c00_bsm
+3fe136f46ee14 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_108
 3fe1474fa1a21 /Assets/ssd/pack/location/afgh/pack_extraSmall/145/afgh_path_145_146
 3fe162519d495 /Assets/ssd/level_asset/defense_game/field/c20010_wave_03
 3fe1d2935a730 /Assets/tpp/pack/location/mafr/pack_small/105/mafr_105_102
@@ -49254,6 +49451,7 @@
 3fead8ccf198a /Assets/tpp/ui/texture/Lyric/lyric_b_25_alp_nmp
 3feb10aca508d /shaders/dx11/GrModelShaders_dx11
 3feb17d378e80 /Assets/tpp/environ/superlow/mtbs/unique/uq0000/sourceimages/spl_mtbs_uq0000_wl_c17_bsm
+3feb1e9a1b5ea /Assets/mgo/environ/object/mgo_gntn/toilet/mgog_tlet001/sourceimages/mgog_tlet001_nw_nrm
 3feb47519407c /Assets/tpp/common_source/fmtr/decal/cyprus/cm_cypr_dc_wall006/sourceimages/cm_cypr_dc_wall006_nrm
 3febb0ff3ac8a /Assets/ssd/pack/environ/stagelow/ssav/small_lod0/138/ssav_slod0_138_132
 3febdb78f430c /Assets/tpp/effect/vfx_pic/smoke/fx_smkcom05_ks_alp_clp
@@ -49558,6 +49756,7 @@
 4370352d98cd /Assets/ssd/level_asset/defense_game/village/c20115_quest_01
 437e5f3691fb /Assets/ssd/pack/location/afgh/pack_small/145/afgh_145_139
 4382ce6cf127 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins001/sourceimages/afgh_rins001_b7_bsm
+4382eeaadff8 /Assets/tpp/pack/ui/lang/lang_tpp_system_ps4_chn
 43874239f468 /Assets/tpp/effect/vfx_pic/flare/fx_flrcom01_ib_alp
 438987918812 /Assets/tpp/sound/external/tape/tp_m_10150_01
 43937553d785 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall001/sourceimages/cm_mtbs_wall001_vc_hnm
@@ -50155,6 +50354,7 @@
 4c4cd54d5282 /Assets/tpp/chara/sna/Pictures/sna2_face0_rain_sub_nrm
 4c50a9f9f1d7 /Assets/tpp/pack/location/afgh/pack_small/122/afgh_122_112
 4c5100204c24 /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/140/mafr_slod0_140_128
+4c532dfe51c /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_103
 4c55c2bb0442 /Assets/tpp/ui/ModelAsset/hud_timecig/Pictures/hud_tmcg_rev_blr_b
 4c569131927a /Assets/tpp/environ/object/mother_base/bridge/mtbs_brdg001/sourceimages/mtbs_brdg001_wa_c04_bsm
 4c5c59b1959d /Assets/tpp/environ/object/old_mother_base/deck/ombs_deck007/sourceimages/ombs_deck007_va_nrm
@@ -50372,6 +50572,7 @@
 4f4f6be544ab /Assets/tpp/pack/location/afgh/pack_small/140/afgh_140_120
 4f511ebbee94 /Assets/tpp/pack/location/afgh/pack_small/118/afgh_118_106
 4f52b9775d38 /Assets/tpp/pack/fova/common_source/chara/cm_head/face_deco/cm_w009_m
+4f533eb6376e /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_107
 4f54887b4fc0 /Assets/tpp/item/ibo/Pictures/ibo5_main0_def_nrm
 4f560119b702 /Assets/tpp/environ/stagelow/mafr/large/savannah/sourceimages/s_mafr_savanna_lod1_nrm
 4f5630f6356 /Assets/mgo/ui/texture/Avatar_mgo/eyeblow/ui_avatar_f_preset_eyeblow_1
@@ -51085,6 +51286,7 @@
 5a8c04dcd2fc /Assets/sh/chara/plr/Pictures/cm_flat_gray
 5a8e06063e13 /Assets/tpp/pack/location/mafr/pack_small/160/mafr_160_149
 5a8fa8520a46 /Assets/ssd/demo/demo_stream/JpnVoice/p10_000060
+5a928818ffb4 /Assets/mgo/environ/object/mgo_gntn/toilet/mgog_tlet001/sourceimages/mgog_tlet001_nw_bsm
 5a99905c7c8c /Assets/tpp/pack/location/mafr/pack_small/111/mafr_111_118
 5a9b74370353 /Assets/ssd/pack/gimmick/common/gimmick_main_base
 5aa854349d60 /Assets/ssd/pack/location/afgh/pack_small/126/afgh_126_136
@@ -51223,6 +51425,7 @@
 5ceda83ef61f /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_3_1_t
 5cefd7e1e6cc /Assets/tpp/pack/location/afgh/pack_extraSmall/142/afgh_path_142_121
 5cf2d826265c /Assets/tpp/chara/avm/Pictures/berd/avm_berd1_b2_bk0_bsm_alp
+5cf675013304 /Assets/mgo/pack/location/afda/pack_small/102/afda_102_102
 5cf74221222d /Assets/mgo/pack/ui/lang/lang_mgo_staff_credit_jpn
 5cfcce536876 /Assets/tpp/environ/object/middle_africa/poster/mafr_pstr003/sourceimages/mafr_pstr003_bsm_alp
 5cfe12cfe417 /Assets/tpp/pack/fova/common_source/chara/cm_head/hair/cm_hair_c107
@@ -51361,6 +51564,7 @@
 5f1f37f41fb3 /Assets/tpp/pack/mission2/online/o50050/o50050_area_ly093_cl02
 5f27969986e7 /Assets/ssd/pack/location/ssav/pack_small/134/ssav_134_136
 5f2acbbedf84 /Assets/mgo/pack/location/sva0/pack_dynamic/teamsneak/dynamic_tsneb_sva0
+5f3656b796c0 /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_101
 5f36babe0127 /Assets/tpp/pack/location/afgh/pack_extraSmall/128/afgh_path_128_127
 5f3c22be5739 /Assets/tpp/environ/object/cyprus/elevator/cypr_elvt001/sourceimages/cypr_elvt001_vb_nrm
 5f3c567ff44 /Assets/tpp/environ/object/mother_base/duct/mtbs_duct002/sourceimages/mtbs_duct002_va_bsm
@@ -51541,6 +51745,7 @@
 61f9f6ddbeec /Assets/ssd/sound/asset/ssd_bgm_title
 61fcf2d1ff29 /Assets/ssd/pack/location/afgh/pack_small/149/afgh_149_150
 62029358beb8 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_6_1_f
+620324f68cb8 /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_103
 6204958dc57a /Assets/mgo/sound/asset/vox_add_v111
 620b3684b714 /Assets/tpp/environ/object/afghanistan/building/afgh_buld005/sourceimages/afgh_buld005_b2_lbm
 620fef2945f4 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_7_1_a
@@ -51861,6 +52066,7 @@
 6703628d7969 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wdfm005/sourceimages/cm_afgh_wdfm005_nrm
 67044304179d /Assets/tpp/ui/texture/StaffImage/ui_face_174_0
 67093153fe71 /Assets/tpp/pack/location/afgh/pack_small/104/afgh_104_142
+6710a8522839 /Assets/mgo/pack/location/afn0/pack_small/102/afn0_102_105
 67158f199746 /Assets/tpp/environ/object/afghanistan/wall/afgh_wall008/sourceimages/afgh_wall008_sb_srm
 67164751604e /Assets/tpp/chara/dle/Pictures/dle1_biki0_def_srm
 671fc40a1913 /Assets/tpp/pack/fova/common_source/chara/cm_head/face_deco/sp_w002_m
@@ -51914,6 +52120,7 @@
 67ea67fec986 /Assets/tpp/pack/location/mafr/pack_small/145/mafr_145_132
 67eb4877ba98 /Assets/tpp/ui/Subtitles/subp/EngVoice/ItaText/s10010
 67ec3ce29b0 /Assets/ssd/pack/location/afgh/pack_large/afgh_field
+67f791878b91 /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_102
 67f9319ee3ff /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_7049_h_alp
 67fa53620990 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins001/sourceimages/afgh_rins001_27_nrm
 67fd8042a4fe /Assets/tpp/effect/gr_pic/lut/mtbs_2014E3_a_FILTERLUT
@@ -52241,6 +52448,7 @@
 6d93c871faa5 /Assets/tpp/environ/object/afghanistan/masonry/afgh_msnr001/sourceimages/afgh_msnr001_a2_bsm
 6d952326e793 /Assets/tpp/ui/texture/Customize/color/ui_camo4_c45_lym
 6da29c8f953a /Assets/mgo/common_source/chara/Pictures/cm_c029_lym
+6da8bcc29146 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_102
 6da8d681443f /Assets/tpp/pack/location/mafr/pack_small/109/mafr_109_105
 6daae8e327b3 /Assets/tpp/chara/dlc/Pictures/dlc1_chst0_def_c04_bsm
 6dac6ef709a /Assets/tpp/common_source/environ/mother_base/cm_mtbs_stpl001/sourceimages/cm_mtbs_stpl001_cb_trm
@@ -52732,6 +52940,7 @@
 74c5a4fe201b /Assets/tpp/pack/location/mafr/pack_small/120/mafr_120_144
 74c7563136b9 /Assets/tpp/environ/object/cyprus/book/cypr_book001/sourceimages/cypr_book001_srm
 74c79e7dd90b /Assets/tpp/pack/location/afgh/pack_small/156/afgh_156_160
+74c8b8bf33b7 /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_107
 74c9e8509c7e /Assets/tpp/pack/location/mtbs/pack_area/mtbs_area_ly070_cl06
 74cbeb65b354 /Assets/ssd/pack/location/ssav/pack_extraSmall/139/ssav_path_139_128
 74cc7c59fb4c /Assets/tpp/common_source/environ/mother_base/cm_mtbs_wall021/sourceimages/cm_mtbs_wall021_vg_hnm
@@ -52861,6 +53070,7 @@
 769cf72b2d5e /Assets/tpp/chara/wsp/Pictures/wsp0_face0_dam_bsm
 76aaace7b354 /Assets/tpp/ui/texture/DemoFont/handwriting/ui_hdwrt_small_sb_alp
 76aca354c0dd /Assets/ssd/pack/environ/stagelow/mafr/small_lod0/150/mafr_slod0_150_124
+76b13e3fc2d6 /Assets/mgo/pack/location/cuba/pack_small/103/cuba_103_104
 76b3cb5a6791 /Assets/tpp/ui/texture/DemoFont/handwriting/ui_hdwrt_cap_i_alp
 76bf89aea781 /Assets/tpp/environ/object/middle_africa/cliff/mafr_clff029/sourceimages/mafr_clff029_v0_bsm
 76d3c6abb4f1 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_wall008/sourceimages/cm_gntn_wall008_hnm
@@ -52992,6 +53202,7 @@
 78df4f18942f /Assets/tpp/pack/location/afgh/pack_small/131/afgh_131_130
 78e4300fe449 /Assets/tpp/environ/object/guantanamo/water_tower/gntn_wttw003/sourceimages/gntn_wttw003_dr_bsm_alp
 78e5833faf82 /Assets/tpp/pack/location/afgh/pack_small/119/afgh_119_122
+78e87efed6a6 /Assets/mgo/pack/location/cuba/pack_small/102/cuba_102_107
 78ed12014a09 /Assets/tpp/pack/location/mafr/pack_extraSmall/151/mafr_path_151_127
 78f4566d7eb0 /Assets/tpp/pack/location/mafr/pack_small/124/mafr_124_134
 78f4e3915d09 /Assets/tpp/pack/location/mtbs/pack_area/mtbs_area_ly040_cl03
@@ -53020,6 +53231,7 @@
 79557f6a0f7c /Assets/tpp/pack/location/mtbs/pack_area/mtbs_area_ly022_cl03
 7955cacba4d9 /Assets/tpp/pack/location/afgh/pack_small/130/afgh_130_103
 7959a8717507 /Assets/mgo/ui/texture/EquipIcon/color/reh_c09
+795a973bc875 /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_108
 795ae493cd42 /Assets/ssd/pack/location/mafr/pack_extraSmall/145/mafr_path_145_112
 7961b0878a20 /Assets/tpp/mecha/nmt/Pictures/nmt0_inte0_def_nrm
 796330bf80da /Assets/tpp/environ/object/old_mother_base/heliport/ombs_hlpr001/sourceimages/ombs_hlpr001_al_srm
@@ -53158,6 +53370,7 @@
 7b5a46e50dd5 /Assets/ssd/pack/location/mafr/pack_small/151/mafr_151_125
 7b5ac8e1362b /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/104/afgh_slod0_104_132
 7b5b9f3eaa7 /Assets/tpp/environ/object/mother_base/building/mtbs_buld011/sourceimages/mtbs_buld011_wd_bsm
+7b5eef94acee /Assets/mgo/pack/location/cuba/pack_small/113/cuba_113_104
 7b61177c5f80 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_pipe002/sourceimages/cm_mtbs_pipe002_vc_bsm_alp
 7b6af2e591fd /Assets/ssd/ui/texture/briefing_photo/k40230_04
 7b6c533f9581 /Assets/tpp/ui/texture/WeaponPartsIcon/barrel/ui_wpp_ba00_main6_def_alp
@@ -53293,6 +53506,7 @@
 7d5b65b97fa0 /Assets/tpp/ui/texture/WeaponPartsIcon/receiver/ui_wpp_hg01_main1_def_alp
 7d5e4aa67c6f /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall075/sourceimages/cm_afgh_wall075_nrm
 7d5ef82c8b08 /Assets/ssd/pack/location/afgh/pack_extraSmall/120/afgh_path_120_138
+7d676f876f7e /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_103
 7d6f681f8c99 /Assets/tpp/environ/object/afghanistan/truck/afgh_trck001/sourceimages/afgh_trck001_ad_srm
 7d6ff09f1193 /Assets/tpp/ui/texture/StaffImage/ui_face_272_1
 7d70c2493b51 /Assets/ssd/pack/player/avatar/hair/plfova_avf_hair_d0_v00
@@ -53428,6 +53642,7 @@
 7fd8e122c5a1 /Assets/tpp/weapon/asw/Pictures/sr02_optn2_aw1_srm
 7fd8e2bed8fd /Assets/tpp/chara/nrs/Pictures/nrs0_face0_def_c00_dtm
 7fda5958532a /Assets/tpp/environ/object/afghanistan/bridge/afgh_brdg002/sourceimages/afgh_brdg002_bsm
+7fdefcbc92fd /Assets/mgo/ui/ModelAsset/ui_result/Pictures/ui_result_icons
 7fdf97c0645a /Assets/tpp/ui/texture/StaffImage/ui_face_478_0
 7fe7e5d1f1e6 /Assets/tpp/environ/object/afghanistan/light/afgh_lght003/sourceimages/afgh_lght003_srm
 7feac635c2fc /Assets/tpp/pack/collectible/fova/underBarrel/gl04_main2_def_cam
@@ -53438,6 +53653,7 @@
 7fff103ff61b /Assets/tpp/weapon/bar/Pictures/ba01_main6_def_srm
 800081ec99a8 /Assets/tpp/environ/object/mother_base/building/mtbs_buld014/sourceimages/mtbs_buld014_c02_bsm
 8004144e2410 /Assets/tpp/common_source/fmtr/decal/middle_africa/cm_mafr_dc_dirt002/sourceimages/cm_mafr_dc_dirt002_bl_srm
+800c2c80e7b3 /Assets/mgo/pack/location/cuba/pack_small/116/cuba_116_105
 800e0240576c /Assets/tpp/common_source/environ/guantanamo/cm_gntn_cabl004/sourceimages/cm_gntn_cabl004_nrm
 8010255e12a0 /Assets/tpp/pack/location/mafr/pack_small/123/mafr_123_115
 8021b3fa8482 /Assets/tpp/pack/ui/subtitles/JpnVoice/EngText/s10054_subtitles
@@ -53765,6 +53981,7 @@
 856a8b9fa1fe /Assets/mgo/chara/avm/Pictures/face/avf0_type0_v03_c04_bsm
 856c4bb7a2f0 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_wall046/sourceimages/cm_afgh_wall046_nrm
 856ec3491943 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_8006_l_alp
+857225fa7099 /Assets/tpp/ui/texture/Chapter/terop_chapter_2_kor_alp_nmp
 8577cd08c9d5 /Assets/tpp/pack/location/mafr/pack_extraSmall/130/mafr_path_130_133
 8585f0e54aa7 /Assets/tpp/pack/fova/chara/dlf/dlf0_plym0_v04
 858de1d007e9 /Assets/tpp/common_source/fmtr/terrain_decal/cyprus/cm_cypr_td_road001/sourceimages/cm_cypr_td_road001_nrm
@@ -54298,6 +54515,7 @@
 8d6e17e4c09e /Assets/tpp/pack/location/mafr/pack_small/132/mafr_132_161
 8d6fd027c8c6 /Assets/tpp/weapon/shg/Pictures/sg01_rail0_def_nrm
 8d726e743f2c /Assets/ssd/pack/ui/subtitles/JpnVoice/EngText/c20010_subtitles
+8d77a293bd3c /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_103
 8d793518ec2c /Assets/tpp/ui/texture/DemoFont/handwriting/ui_hdwrt_cap_s_alp
 8d7971051937 /Assets/tpp/environ/object/afghanistan/sunshade/afgh_snsh002/sourceimages/afgh_snsh002_nrm
 8d804b77df19 /Assets/mgo/pack/location/cuba/pack_dynamic/teamsneak/dynamic_teamsneak_cuba_discB_4
@@ -54646,6 +54864,7 @@
 92cadeea15da /Assets/tpp/effect/vfx_pic/dust/fx_dstbug01_ks_alp_clp
 92cdc640d754 /Assets/tpp/weapon/snr/Pictures/sr06_supp0_def_c00_bsm
 92cf603477e7 /Assets/ssd/pack/location/afgh/pack_small/142/afgh_142_148
+92d1cc3cb1a0 /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_103
 92d46546f894 /Assets/tpp/pack/location/afgh/pack_small/155/afgh_155_109
 92d5117f3032 /Assets/tpp/pack/location/afgh/pack_small/120/afgh_120_135
 92d5bfcac390 /Assets/tpp/pack/location/mafr/pack_small/155/mafr_155_109
@@ -54861,6 +55080,7 @@
 962edc04c420 /Assets/tpp/pack/location/afgh/pack_extraSmall/116/afgh_path_116_121
 9634b8c55599 /Assets/ssd/pack/player/fova_dlc1/arm/arm18_main1_v00
 963c46309a8d /Assets/tpp/ui/texture/StaffImage/ui_face_256_2
+963ffcc2ed9 /Assets/tpp/pack/ui/lang/lang_tpp_system_ps3_chn
 9641020996c6 /Assets/tpp/environ/object/mother_base/tank/mtbs_tank003/sourceimages/mtbs_tank003_hnm
 964e9e005720 /Assets/tpp/pack/location/mafr/pack_extraSmall/121/mafr_path_121_124
 965611a5d158 /Assets/tpp/ui/texture/Lyric/lyric_c_17_alp_nmp
@@ -55586,6 +55806,7 @@ a17e08564d45 /Assets/sh/environ/object/shsb/ashtray/shsb_asht001/sourceimages/sh
 a17eda4b941b /Assets/ssd/pack/location/afgh/pack_extraSmall/131/afgh_path_131_132
 a1822159e304 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_29_h_alp
 a18289365032 /Assets/tpp/ui/texture/map/map_afgh/height_divide/afgh_hgt_c_dv_04_01_clp_alp
+a184eb1d0f84 /Assets/mgo/pack/location/cuba/pack_small/114/cuba_114_107
 a18592ac619b /Assets/tpp/pack/environ/stagelow/afgh/small_lod1/108/afgh_slod1_108_132
 a18ee0e48ed7 /Assets/ssd/ui/texture/logo/common_cesa_logo_clp_nmp
 a18f02dff663 /Assets/tpp/pack/mission2/online/o50050/o50050_area_ly012_cl06
@@ -55674,6 +55895,7 @@ a2e36f89c7a9 /Assets/tpp/ui/Subtitles/subp/EngVoice/PorText/s10130
 a2e3e425ea82 /Assets/ssd/level_asset/defense_game/debug/debug_c20110_test
 a2e4e4d88732 /Assets/tpp/pack/ui/subtitles/EngVoice/JpnText/s10081_subtitles
 a2e7cf4cc152 /Assets/tpp/effect/vfx_pic/water/fx_wtrdrp03s_iy_hnm
+a2e917dfcde7 /Assets/mgo/pack/location/afc1/pack_small/101/afc1_101_106
 a2ec664dcd2d /Assets/ssd/pack/location/ssav/pack_small/136/ssav_136_132
 a2ece31bbd76 /Assets/mgo/weapon/onw/Pictures/sg04_owep0_def_mtm
 a2edc14ac4a3 /Assets/tpp/chara/qui/Pictures/qui0_hair0_def_bsm_alp
@@ -56045,6 +56267,7 @@ a82be50cc1f7 /Assets/ssd/pack/location/mafr/pack_extraSmall/133/mafr_path_133_12
 a82d06eeef6f /Assets/tpp/environ/object/afghanistan/cliff/afgh_clff022/sourceimages/afgh_clff022_5m_bsm
 a83502aa43be /Assets/tpp/environ/object/afghanistan/house/afgh_hous025/sourceimages/afgh_hous025_gl_bsm
 a836e6e9ee3a /Assets/tpp/environ/object/mother_base/steel_tower/mtbs_sttw001/sourceimages/mtbs_sttw001_p3_alp_bsm
+a83b1983caf1 /Assets/mgo/pack/location/afc0/pack_small/108/afc0_108_102
 a83f43f9baad /Assets/tpp/pack/location/mafr/pack_small/136/mafr_136_148
 a848f39bdbec /Assets/tpp/environ/object/old_mother_base/net/ombs_nett001/sourceimages/ombs_nett001_nrm
 a84daef8f543 /Assets/tpp/environ/object/middle_africa/stone/mafr_ston002/sourceimages/mafr_ston002_srm
@@ -56138,6 +56361,7 @@ a9e844971418 /Assets/tpp/pack/location/mafr/pack_small/128/mafr_128_154
 a9ef090d6cdb /Assets/tpp/chara/pfs/Pictures/pfs0_body4_def_c01_bsm
 a9efc6272f54 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_pllr003/sourceimages/cm_afgh_pllr003_bsm
 a9f0ccf686c2 /Assets/tpp/pack/location/afgh/pack_small/125/afgh_125_136
+a9f802aa00b2 /Assets/mgo/pack/location/afn0/pack_small/103/afn0_103_101
 a9fcb482607e /Assets/ssd/pack/ui/subtitles/JpnVoice/ItaText/s10035_subtitles
 a9fce2407f27 /Assets/tpp/environ/object/afghanistan/transformer/afgh_trsf003/sourceimages/afgh_trsf003_qi_bsm
 aa0012b8dc14 /Assets/ssd/ui/texture/DemoFont/passport/ui_pass_word_abc_p_alp
@@ -56882,6 +57106,7 @@ b5106a83217f /Assets/tpp/pack/collectible/fova/receiver/hg06_main0_def
 b5204d562c86 /Assets/tpp/pack/location/mafr/pack_small/122/mafr_122_114
 b5255a5f275b /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/114/mafr_slod0_114_106
 b527795ad543 /Assets/tpp/common_source/environ/afghanistan/cm_afgh_fctr001/sourceimages/cm_afgh_fctr001_i2_nrm
+b52883e28b1f /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_101
 b52ac0db5651 /Assets/tpp/weapon/bar/Pictures/ba03_main0_def_mtm
 b5301a95e2e1 /Assets/tpp/common_source/chara/human/Pictures/cm_mout0_low_nrm
 b53353c7b4c4 /Assets/ssd/pack/location/mafr/pack_extraSmall/136/mafr_path_136_110
@@ -57312,6 +57537,7 @@ bc34f7dfe5e8 /Assets/tpp/ui/texture/EquipIcon/npc/ui_wp_sld_sv_alp
 bc375a72e2ac /Assets/mgo/chara/rec_cloth/Pictures/rcl1_main0_def_mtm
 bc383bb0adc4 /Assets/tpp/pack/ui/subtitles/EngVoice/FreText/s10043_subtitles
 bc3ba5aa4de1 /Assets/tpp/ui/texture/map/map_mafr/photo_divide/mafr_pht_dv_01_08_clp_alp
+bc4089b9183 /Assets/mgo/pack/location/cuba/pack_small/105/cuba_105_106
 bc43150ee038 /Assets/ssd/ui/texture/DemoFont/passport/ui_pass_word_num_6_alp
 bc4385a32dbd /Assets/tpp/environ/object/cyprus/elevator/cypr_elvt001/sourceimages/cypr_elvt001_vb_bsm
 bc47c4da9ade /Assets/tpp/environ/object/middle_africa/candle/mafr_cndl001/sourceimages/mafr_cndl001_wz_alp_bsm
@@ -58185,6 +58411,7 @@ ca2db673cbc3 /Assets/ssd/pack/location/mafr/pack_small/138/mafr_138_119
 ca381e6fa77c /Assets/tpp/pack/location/mtbs/pack_area/mtbs_area_ly093_cl00
 ca3bd9797202 /Assets/ssd/pack/npc/gameobject/npc_gameobject_mimic_64c
 ca482297402 /Assets/tpp/pack/fova/chara/ddg/ddg0_v00_c03
+ca485ff6df3 /Assets/mgo/pack/location/afda/pack_small/108/afda_108_104
 ca4ba7662e8c /Assets/mgo/pack/player/fova/teb_c08
 ca4bc76fc331 /Assets/tpp/common_source/environ/old_mother_base/cm_ombs_prst002/sourceimages/cm_ombs_prst002_vr_bsm_alp
 ca4f16dace16 /Assets/tpp/demo/demo_stream/p41_060110_000_final
@@ -58669,6 +58896,7 @@ d23ab7b725ce /Assets/ssd/pack/location/mafr/pack_extraSmall/157/mafr_path_157_11
 d23bbe77267e /Assets/tpp/weapon/bar/Pictures/ba00_main7_cam_c00_bsm
 d24402091e15 /Assets/ssd/chara/body/Pictures/bdm13_main0_def_dtm
 d248c9da7944 /Assets/tpp/pack/location/mafr/pack_small/118/mafr_118_111
+d24d12ddd41c /Assets/mgo/pack/location/afda/pack_small/101/afda_101_101
 d24d536d7f34 /Assets/sh/environ/object/shsb/bath/shsb_bath001/sourceimages/shsb_bath001_to02_bsm
 d2523f4414bc /Assets/tpp/environ/object/cyprus/stretcher/cypr_strt001/sourceimages/cypr_strt001_srm
 d25836c547bc /Assets/mgo/pack/player/fova/com_t12_c02
@@ -59280,6 +59508,7 @@ db3d50a887d /Assets/tpp/pack/location/afgh/pack_small/151/afgh_151_151
 db3e2779097d /Assets/tpp/pack/location/afgh/pack_small/142/afgh_142_151
 db474283f1d3 /Assets/tpp/environ/object/mother_base/vinyl/mtbs_vnyl001/sourceimages/mtbs_vnyl001_hnm
 db4a55d2d1b9 /Assets/tpp/common_source/layer/cm_scol4_c20_lym
+db5045b145c6 /Assets/mgo/effect/vfx_pic/chara/fx_chrbrdrvn02_su_alp_clp
 db60456a6860 /Assets/tpp/environ/object/mother_base/building/mtbs_buld014/sourceimages/mtbs_buld014_c01_bsm
 db61962675c /Assets/mgo/ui/texture/EquipIcon/appeal/ui_appeal_15_alp
 db72289b8f85 /Assets/tpp/environ/object/afghanistan/watchtower/afgh_wtct001/sourceimages/afgh_wtct001_ir_srm
@@ -59331,6 +59560,7 @@ dc3c425f1a25 /Assets/tpp/pack/location/afgh/pack_small/154/afgh_154_157
 dc3cc481b781 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/136/afgh_slod0_136_158
 dc3ead76d8ec /Assets/ssd/chara/head/Pictures/hdf27_main0_def_bsm
 dc40a2288e1f /Assets/tpp/weapon/put/Pictures/pt07_main3_def_nrm
+dc5a5f36a7ef /Assets/mgo/pack/location/cuba/pack_small/111/cuba_111_105
 dc5aff637075 /Assets/tpp/pack/location/mafr/pack_small/139/mafr_139_160
 dc623e7c5c4c /Assets/tpp/chara/avm/Pictures/hair/avm_hair1_b0_wh0_bsm_alp
 dc6361079fcd /Assets/tpp/pack/player/avatar/deform/pldfrm_avf0_type1_v00
@@ -59676,6 +59906,7 @@ e130a4de3cef /Assets/tpp/pack/location/afgh/pack_small/134/afgh_134_130
 e132310283c5 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins001/sourceimages/afgh_rins001_b6_bsm
 e133cd95edf8 /Assets/tpp/ui/texture/Avatar/deco/ui_avatar_preset_deco_12
 e1372926ff1b /Assets/tpp/pack/location/mafr/pack_small/115/mafr_115_124
+e1440044189a /Assets/mgo/pack/location/cuba/pack_small/115/cuba_115_103
 e14727885627 /Assets/tpp/environ/object/guantanamo/trash/gntn_trsh001/sourceimages/gntn_trsh001_nrm
 e147a1f2f9e4 /Assets/tpp/environ/object/mother_base/antenna/mtbs_antn004/sourceimages/mtbs_antn004_srm
 e154c94e4512 /Assets/tpp/common_source/environ/cyprus/cm_cypr_tmbr001/sourceimages/cm_cypr_tmbr001_nrm
@@ -59702,6 +59933,7 @@ e1a76ce8df2e /Assets/tpp/pack/player/parts/plvoice_ddf_c
 e1a884d17fc2 /Assets/ssd/pack/location/mafr/pack_extraSmall/156/mafr_path_156_112
 e1a91768b6bc /Assets/ssd/ui/texture/common/cmn_ui_eff_line_1
 e1affabd29da /Assets/tpp/environ/object/afghanistan/building/afgh_buld003/sourceimages/afgh_buld003_a5_nrm
+e1b0af807127 /Assets/mgo/pack/location/afc0/pack_small/101/afc0_101_101
 e1b69b238403 /Assets/ssd/chara/kaiju/Pictures/kij0_main0_sta_srm
 e1b78e5fa1dd /Assets/tpp/pack/location/mafr/pack_extraSmall/132/mafr_path_132_128
 e1b90497db25 /Assets/tpp/environ/object/afghanistan/cliff/afgh_clff038/sourceimages/afgh_clff038_l5_lbm
@@ -59838,6 +60070,7 @@ e3b72317b9f9 /Assets/tpp/pack/location/afgh/pack_extraSmall/135/afgh_path_135_14
 e3b87c855ac3 /Assets/tpp/environ/object/middle_africa/gunny_sack/mafr_gnsc002/sourceimages/mafr_gnsc002_v3_bsm
 e3c02135d29c /Assets/mgo/common_source/chara/Pictures/cm_c075_lym
 e3c8226ca28d /Assets/ssd/level_asset/defense_game/debug/d52500_attack_3
+e3ce290697da /Assets/mgo/pack/location/afn0/pack_small/101/afn0_101_107
 e3ce99fceaa6 /Assets/tpp/environ/object/middle_africa/ground/mafr_grnd001/sourceimages/mafr_grnd001_ed_bsm
 e3cf5199cb30 /Assets/ssd/pack/location/mafr/pack_small/142/mafr_142_126
 e3d18b0c2b0e /Assets/tpp/chara/qui/Pictures/qui3_cloth0_def_nrm
@@ -59846,6 +60079,7 @@ e3e08a4d4b4a /Assets/tpp/ui/texture/Customize/color/ui_hrs_head_02
 e3e7293e1ab6 /Assets/tpp/ui/texture/Motherbase/ui_mtbs_pf_6_2_m
 e3e7b81b002d /Assets/mgo/chara/cmn_suit/Pictures/cmn1_chst1_def_c38_lbm
 e3e7d4d7879c /Assets/tpp/weapon/hag/Pictures/hg10_stck0_def_nrm
+e3eba8d137ff /Assets/mgo/pack/location/afda/pack_small/108/afda_108_108
 e3ec550db654 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_blcn001/sourceimages/cm_mtbs_blcn001_srm
 e3ee97b3a438 /Assets/tpp/chara/dlf/Pictures/cm_48_lym
 e3f0e49cc8cc /Assets/tpp/sound/external/tape/tp_m_10240_04
@@ -60406,6 +60640,7 @@ ec6938037e14 /Assets/tpp/common_source/environ/mother_base/cm_mtbs_ctwk004/sourc
 ec6ae82866b5 /Assets/tpp/chara/vol/Pictures/vol0_cobr0_def_bsm_alp
 ec6c2163926 /Assets/tpp/pack/environ/stagelow/afgh/small_lod0/122/afgh_slod0_122_146
 ec6defd947ff /Assets/tpp/environ/object/afghanistan/building/afgh_buld003/sourceimages/afgh_buld003_a5_srm
+ec6e93052eeb /Assets/mgo/pack/location/cuba/pack_small/104/cuba_104_102
 ec703a464f34 /Assets/tpp/common_source/fmtr/terrain_decal/afghanistan/cm_afgh_td_road009/sourceimages/cm_afgh_td_road009_bsm_alp
 ec765af85958 /Assets/ssd/pack/location/afgh/pack_small/140/afgh_140_149
 ec779dd6d844 /Assets/tpp/environ/object/mother_base/heliport/mtbs_hlpr001/sourceimages/mtbs_hlpr001_vb_c09_bsm
@@ -60744,6 +60979,7 @@ f153749de954 /Assets/tpp/environ/superlow/mtbs/common/fndt_plnt_uc/sourceimages/
 f15378305496 /Assets/tpp/pack/location/mafr/pack_small/109/mafr_109_156
 f1539d9b350a /Assets/tpp/pack/location/afgh/pack_small/151/afgh_151_127
 f15700f96de9 /Assets/tpp/common_source/environ/guantanamo/cm_gntn_fenc001/sourceimages/cm_gntn_fenc001_pl_sbm
+f157e38f3b71 /Assets/mgo/pack/ui/lang/lang_mgo_staff_credit_kor
 f15a837c7d51 /Assets/ssd/pack/location/mafr/pack_small/144/mafr_144_122
 f15af8d3270e /Assets/tpp/pack/location/mafr/pack_small/137/mafr_137_118
 f16266889f4 /Assets/tpp/ui/texture/Emblem/front/ui_emb_front_800_h_alp
@@ -60907,6 +61143,7 @@ f3bc1eecc1d1 /Assets/tpp/environ/object/old_mother_base/tank/ombs_tank001/source
 f3bf261b0d73 /Assets/tpp/environ/object/cyprus/light/cypr_lght009/sourceimages/cypr_lght009_srm
 f3bf8199c5cf /Assets/tpp/pack/mission2/common/mis_com_codetalker
 f3c12531937a /Assets/tpp/environ/object/afghanistan/road/afgh_road003/sourceimages/afgh_road003_d2_nrm
+f3c79dc3ac76 /Assets/mgo/pack/location/cuba/pack_small/112/cuba_112_105
 f3c899287fa /Assets/tpp/environ/object/middle_africa/machine/mafr_mchn005/sourceimages/mafr_mchn005_nrm
 f3d2f8b79186 /Assets/tpp/ui/texture/DemoFont/handwriting/ui_hdwrt_cap_t_alp
 f3d640080aae /Assets/tpp/ui/ModelAsset/mb_combat_deployment/Pictures/mb_cb_dpt_mark_dd
@@ -61017,9 +61254,11 @@ f58cf7766565 /Assets/tpp/weapon/asw/Pictures/sg01_main0_aw1_c00_bsm
 f5907bbb7f89 /Assets/ssd/pack/location/afgh/pack_extraSmall/139/afgh_path_139_132
 f59448ecf3ba /Assets/mgo/pack/location/mba2/pack_small/106/mba2_106_101
 f595f81af4e1 /Assets/ssd/demo/demo_stream/p50_000010
+f59811c7be86 /Assets/mgo/environ/object/mgo_gntn/truck/mgog_trck001/sourceimages/mgog_trck001_glas0_nrm
 f598cb38aa9 /Assets/tpp/common_source/environ/cyprus/cm_cypr_roof001/sourceimages/cm_cypr_roof001_rb_bsm
 f59eade678a8 /Assets/tpp/environ/object/mother_base/bridge/mtbs_brdg001/sourceimages/mtbs_brdg001_wd_c07_bsm
 f5a1f91b46fd /Assets/ssd/pack/location/mafr/pack_small/146/mafr_146_120
+f5a5f486a614 /Assets/tpp/pack/mbdvc/mb_child_window_resource_ck
 f5a60b85cd54 /Assets/tpp/environ/object/cyprus/door/cypr_door003/sourceimages/cypr_door003_wn_srm
 f5a64c164bd0 /Assets/tpp/pack/environ/stagelow/mafr/small_lod0/128/mafr_slod0_128_150
 f5aa4d712747 /Assets/tpp/common_source/environ/old_mother_base/cm_ombs_deck001/sourceimages/cm_ombs_deck001_ln_srm
@@ -61076,6 +61315,7 @@ f673801a8e9a /Assets/tpp/environ/object/afghanistan/light/afgh_lght007/sourceima
 f678a7a5be61 /Assets/tpp/environ/object/middle_africa/cliff/mafr_clff003/sourceimages/mafr_clff003_v3_srm
 f67bccb3492e /Assets/tpp/mecha/nmt/Pictures/nmt0_hood0_def_nrm
 f6818ed30d46 /Assets/ssd/pack/location/mafr/pack_small/139/mafr_139_112
+f682ce96e800 /Assets/mgo/pack/location/cuba/pack_small/101/cuba_101_106
 f68bdc89233 /Assets/tpp/pack/mission2/animal/swamp_S/anml_swamp_S_00
 f690c452610f /Assets/ssd/pack/npc/gameobject/npc_gameobject_got1
 f69a474b3c61 /Assets/mgo/sound/asset/sfx_Afc0_Jungle
@@ -61236,6 +61476,7 @@ f8f9ef5332de /Assets/tpp/pack/ui/subtitles/EngVoice/EngText/s10090_subtitles
 f8fa5e817987 /Assets/tpp/environ/object/afghanistan/ruins/afgh_rins008/sourceimages/afgh_rins008_f1_bsm
 f8fac984b808 /Assets/tpp/chara/avm/Pictures/berd/avm_berd0_e2_rd0_bsm_alp
 f8fedeac6ae1 /Assets/mgo/sound/asset/MGO_Preset_Radio_DD
+f9011012038 /Assets/mgo/pack/location/afda/pack_small/108/afda_108_103
 f90111aeffa2 /Assets/tpp/environ/object/middle_africa/tree/mafr_tree023/sourceimages/mafr_tree023_le_srm
 f9032e0a59a9 /Assets/tpp/pack/location/mafr/pack_small/125/mafr_125_103
 f907f49fb8d0 /Assets/tpp/environ/object/afghanistan/hole/afgh_hole001/sourceimages/afgh_hole001_aj_srm
@@ -61294,6 +61535,7 @@ fa185d254ea5 /Assets/tpp/pack/mission2/free/f30050/f30050_hanger_btg02
 fa1907a361e0 /Assets/tpp/ui/texture/map/map_mtbs/parts/dv_0510_alp
 fa20c480b972 /Assets/tpp/environ/object/middle_africa/tank/mafr_tank003/sourceimages/mafr_tank003_i2_srm
 fa217c7f872f /Assets/tpp/common_source/cubemap/environ/mafr/cm_mafr_flst001_cbm/sourceimages/cm_mafr_flst001_cbm
+fa257d31ec35 /Assets/mgo/pack/location/afda/pack_small/101/afda_101_104
 fa282537fa46 /Assets/tpp/sound/asset/vox_player_common
 fa377833a871 /Assets/tpp/pack/location/afgh/pack_extraSmall/137/afgh_path_137_149
 fa377f97f757 /Assets/tpp/pack/location/afgh/pack_small/116/afgh_116_132
